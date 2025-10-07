@@ -1,0 +1,203 @@
+@{
+    ViewData["Title"] = "Hakkımda - Sena Biriktir";
+}
+
+<style>
+  /* Container ve genel ayar */
+  .about-container {
+    background: linear-gradient(135deg, #2a1a2a, #4d1a4d);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 0 30px #ff4da6cc;
+    color: #fff;
+    font-family: 'Montserrat', sans-serif;
+    margin: 30px auto;
+    max-width: 1000px;
+  }
+
+  /* Başlık */
+  .about-title {
+    font-weight: 800;
+    color: #ff4da6;
+    text-shadow: 0 0 15px #ff4da6;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2.5rem;
+  }
+
+  /* Profil resmi */
+  .profile-img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 4px solid #ff4da6;
+    box-shadow: 0 0 20px #ff4da6cc;
+    margin: 0 auto 30px;
+    display: block;
+    object-fit: cover;
+  }
+
+  /* İçerik bölümleri */
+  .about-section {
+    margin-bottom: 30px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    border-left: 4px solid #ff4da6;
+  }
+
+  .section-title {
+    color: #ff4da6;
+    font-weight: 700;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    text-shadow: 0 0 8px #ff4da6;
+  }
+
+  .section-content {
+    color: #ffc0d1;
+    line-height: 1.6;
+    font-size: 1.1rem;
+  }
+
+  /* Yetenekler listesi */
+  .skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 15px;
+  }
+
+  .skill-tag {
+    background: linear-gradient(45deg, #ff4da6, #ff85c1);
+    color: #1a1a1a;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    box-shadow: 0 0 10px #ff4da6cc;
+    transition: transform 0.3s ease;
+  }
+
+  .skill-tag:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 15px #ff4da6;
+  }
+
+  /* İletişim butonları */
+  .contact-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+  }
+
+  .contact-btn {
+    background: linear-gradient(45deg, #333, #555);
+    color: #ffc0d1;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: 2px solid #ff4da6;
+    box-shadow: 0 0 10px #ff4da6cc;
+  }
+
+  .contact-btn:hover {
+    background: linear-gradient(45deg, #ff4da6, #ff85c1);
+    color: #1a1a1a;
+    transform: translateY(-3px);
+    text-decoration: none;
+    box-shadow: 0 0 20px #ff4da6;
+  }
+
+  /* Responsive */
+  @@media (max-width: 768px) {
+    .about-container {
+      padding: 20px;
+      margin: 15px;
+    }
+    
+    .about-title {
+      font-size: 2rem;
+    }
+    
+    .profile-img {
+      width: 150px;
+      height: 150px;
+    }
+    
+    .contact-buttons {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+</style>
+
+<div class="about-container">
+  <h1 class="about-title">Hakkımda</h1>
+  
+  <!-- Profil resmi placeholder - gerçek resim ekleyebilirsiniz -->
+  <img src="/images/profile-placeholder.jpg" alt="Sena Biriktir" class="profile-img" 
+       onerror="this.style.display='none'">
+  
+  <div class="about-section">
+    <h2 class="section-title">Merhaba! 👋</h2>
+    <div class="section-content">
+      Ben Sena Biriktir, yazılım geliştirme alanında tutkulu bir geliştiriciyim. 
+      Teknolojinin sürekli gelişen dünyasında kendimi geliştirmeyi ve yeni şeyler öğrenmeyi seviyorum. 
+      Backend geliştirme konusunda uzmanlaşırken, modern web teknolojileri ile projeler geliştiriyorum.
+    </div>
+  </div>
+
+  <div class="about-section">
+    <h2 class="section-title">🎯 Uzmanlık Alanlarım</h2>
+    <div class="section-content">
+      Yazılım geliştirme sürecinin her aşamasında yer almayı seviyorum. 
+      Özellikle backend sistemler, veritabanı tasarımı ve API geliştirme konularında deneyimliyim.
+    </div>
+    <div class="skills-list">
+      <span class="skill-tag">C#</span>
+      <span class="skill-tag">ASP.NET Core</span>
+      <span class="skill-tag">Python</span>
+      <span class="skill-tag">SQL Server</span>
+      <span class="skill-tag">Entity Framework</span>
+      <span class="skill-tag">REST API</span>
+      <span class="skill-tag">Git</span>
+      <span class="skill-tag">HTML/CSS</span>
+      <span class="skill-tag">JavaScript</span>
+    </div>
+  </div>
+
+  <div class="about-section">
+    <h2 class="section-title">💡 Hedeflerim</h2>
+    <div class="section-content">
+      Sürekli öğrenmeye ve gelişmeye odaklanıyorum. Yapay zeka teknolojileri, 
+      cloud computing ve modern yazılım mimarileri konularında kendimi geliştirmeyi hedefliyorum. 
+      Aynı zamanda açık kaynak projelere katkıda bulunmak ve toplulukla bilgi paylaşımında bulunmak istiyorum.
+    </div>
+  </div>
+
+  <div class="about-section">
+    <h2 class="section-title">🌟 Kişisel Özellikler</h2>
+    <div class="section-content">
+      Problem çözme odaklı, detaylara dikkat eden ve takım çalışmasına yatkın biriyim. 
+      Yeni teknolojileri öğrenmeye açık, yaratıcı çözümler üretmeyi seven ve 
+      sürekli kendini geliştiren bir yazılımcıyım.
+    </div>
+  </div>
+
+  <div class="contact-buttons">
+    <a href="https://www.linkedin.com/in/sena-biriktir-99b22534a/" target="_blank" class="contact-btn">
+      LinkedIn Profilim
+    </a>
+    <a href="mailto:senalofca@gmail.com" class="contact-btn">
+      E-posta Gönder
+    </a>
+    <a href="/Home/iletisim" class="contact-btn">
+      İletişim Sayfası
+    </a>
+  </div>
+</div>

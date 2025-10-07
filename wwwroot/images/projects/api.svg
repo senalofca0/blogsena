@@ -1,0 +1,102 @@
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e1e1e;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#2a2a2a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a1a1a;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="cardGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#333;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#555;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ff4da6;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#ff85c1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff4da6;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="greenGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#27ca3f;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#20a832;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="url(#bgGradient)"/>
+  
+  <!-- Terminal Window -->
+  <rect x="20" y="40" width="360" height="220" rx="10" fill="#1a1a1a" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+  
+  <!-- Terminal Header -->
+  <rect x="20" y="40" width="360" height="30" rx="10" fill="#2a2a2a"/>
+  <rect x="20" y="55" width="360" height="15" fill="#1a1a1a"/>
+  
+  <!-- Terminal Dots -->
+  <circle cx="35" cy="55" r="4" fill="#ff5f56"/>
+  <circle cx="50" cy="55" r="4" fill="#ffbd2e"/>
+  <circle cx="65" cy="55" r="4" fill="#27ca3f"/>
+  
+  <!-- Terminal Title -->
+  <text x="200" y="58" font-family="Monaco, monospace" font-size="10" fill="#aaa" text-anchor="middle">API Documentation - Postman</text>
+  
+  <!-- Main Content Area -->
+  <rect x="35" y="85" width="330" height="160" rx="5" fill="#0d1117"/>
+  
+  <!-- API Endpoints -->
+  <rect x="45" y="95" width="310" height="20" rx="3" fill="#21262d"/>
+  <rect x="50" y="98" width="30" height="14" rx="2" fill="url(#greenGradient)"/>
+  <text x="65" y="107" font-family="Monaco, monospace" font-size="8" fill="white" text-anchor="middle" font-weight="bold">GET</text>
+  <text x="90" y="107" font-family="Monaco, monospace" font-size="9" fill="#58a6ff">/api/users</text>
+  <text x="330" y="107" font-family="Monaco, monospace" font-size="8" fill="#7c3aed">200 OK</text>
+  
+  <rect x="45" y="120" width="310" height="20" rx="3" fill="#21262d"/>
+  <rect x="50" y="123" width="30" height="14" rx="2" fill="#ff6b35"/>
+  <text x="65" y="132" font-family="Monaco, monospace" font-size="8" fill="white" text-anchor="middle" font-weight="bold">POST</text>
+  <text x="90" y="132" font-family="Monaco, monospace" font-size="9" fill="#58a6ff">/api/users</text>
+  <text x="330" y="132" font-family="Monaco, monospace" font-size="8" fill="#7c3aed">201 Created</text>
+  
+  <rect x="45" y="145" width="310" height="20" rx="3" fill="#21262d"/>
+  <rect x="50" y="148" width="30" height="14" rx="2" fill="#ffd700"/>
+  <text x="65" y="157" font-family="Monaco, monospace" font-size="8" fill="black" text-anchor="middle" font-weight="bold">PUT</text>
+  <text x="90" y="157" font-family="Monaco, monospace" font-size="9" fill="#58a6ff">/api/users/{id}</text>
+  <text x="330" y="157" font-family="Monaco, monospace" font-size="8" fill="#7c3aed">200 OK</text>
+  
+  <rect x="45" y="170" width="310" height="20" rx="3" fill="#21262d"/>
+  <rect x="50" y="173" width="30" height="14" rx="2" fill="#dc3545"/>
+  <text x="65" y="182" font-family="Monaco, monospace" font-size="7" fill="white" text-anchor="middle" font-weight="bold">DELETE</text>
+  <text x="90" y="182" font-family="Monaco, monospace" font-size="9" fill="#58a6ff">/api/users/{id}</text>
+  <text x="330" y="182" font-family="Monaco, monospace" font-size="8" fill="#7c3aed">204 No Content</text>
+  
+  <!-- JSON Response -->
+  <rect x="45" y="200" width="310" height="35" rx="3" fill="#0d1117" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+  <text x="50" y="212" font-family="Monaco, monospace" font-size="8" fill="#79c0ff">{</text>
+  <text x="60" y="220" font-family="Monaco, monospace" font-size="8" fill="#f85149">"id"</text>
+  <text x="85" y="220" font-family="Monaco, monospace" font-size="8" fill="#aaa">:</text>
+  <text x="95" y="220" font-family="Monaco, monospace" font-size="8" fill="#a5d6ff">1</text>
+  <text x="105" y="220" font-family="Monaco, monospace" font-size="8" fill="#aaa">,</text>
+  <text x="60" y="228" font-family="Monaco, monospace" font-size="8" fill="#f85149">"name"</text>
+  <text x="95" y="228" font-family="Monaco, monospace" font-size="8" fill="#aaa">:</text>
+  <text x="105" y="228" font-family="Monaco, monospace" font-size="8" fill="#a5d6ff">"John Doe"</text>
+  <text x="50" y="232" font-family="Monaco, monospace" font-size="8" fill="#79c0ff">}</text>
+  
+  <!-- Status Indicators -->
+  <circle cx="320" cy="100" r="3" fill="#27ca3f"/>
+  <circle cx="320" cy="125" r="3" fill="#27ca3f"/>
+  <circle cx="320" cy="150" r="3" fill="#27ca3f"/>
+  <circle cx="320" cy="175" r="3" fill="#27ca3f"/>
+  
+  <!-- Decorative Elements -->
+  <circle cx="50" cy="280" r="3" fill="url(#accentGradient)" opacity="0.6"/>
+  <circle cx="350" cy="280" r="2" fill="url(#accentGradient)" opacity="0.4"/>
+  <circle cx="380" cy="50" r="2" fill="url(#accentGradient)" opacity="0.5"/>
+  
+  <!-- API Icon -->
+  <circle cx="350" cy="110" r="12" fill="url(#accentGradient)"/>
+  <text x="350" y="115" font-family="Monaco, monospace" font-size="10" fill="white" text-anchor="middle" font-weight="bold">API</text>
+  
+  <!-- Connection Lines -->
+  <path d="M 100 50 Q 150 30 200 50" stroke="url(#accentGradient)" stroke-width="2" fill="none" opacity="0.6"/>
+  <path d="M 200 50 Q 250 30 300 50" stroke="url(#accentGradient)" stroke-width="2" fill="none" opacity="0.6"/>
+  <circle cx="100" cy="50" r="2" fill="url(#accentGradient)"/>
+  <circle cx="200" cy="50" r="2" fill="url(#accentGradient)"/>
+  <circle cx="300" cy="50" r="2" fill="url(#accentGradient)"/>
+</svg>

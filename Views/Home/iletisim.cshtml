@@ -1,0 +1,260 @@
+@{
+    ViewData["Title"] = "İletişim - Sena Biriktir";
+}
+
+<style>
+  /* Container ve genel ayar */
+  .contact-container {
+    background: linear-gradient(135deg, #2a1a2a, #4d1a4d);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 0 30px #ff4da6cc;
+    color: #fff;
+    font-family: 'Montserrat', sans-serif;
+    margin: 30px auto;
+    max-width: 800px;
+  }
+
+  /* Başlık */
+  .contact-title {
+    font-weight: 800;
+    color: #ff4da6;
+    text-shadow: 0 0 15px #ff4da6;
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2.5rem;
+  }
+
+  /* İletişim kartları */
+  .contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-bottom: 40px;
+  }
+
+  .contact-card {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05));
+    border-radius: 15px;
+    padding: 25px;
+    border: 2px solid #ff4da6;
+    box-shadow: 0 0 20px #ff4da6cc;
+    transition: all 0.3s ease;
+    text-align: center;
+  }
+
+  .contact-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 30px #ff4da6;
+    border-color: #ff85c1;
+  }
+
+  .contact-icon {
+    font-size: 3rem;
+    color: #ff4da6;
+    margin-bottom: 15px;
+    text-shadow: 0 0 10px #ff4da6;
+  }
+
+  .contact-card h3 {
+    color: #ff4da6;
+    font-weight: 700;
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+  }
+
+  .contact-info {
+    color: #ffc0d1;
+    line-height: 1.6;
+    margin-bottom: 20px;
+  }
+
+  .contact-link {
+    background: linear-gradient(45deg, #ff4da6, #ff85c1);
+    color: #1a1a1a;
+    padding: 10px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    display: inline-block;
+    box-shadow: 0 0 10px #ff4da6cc;
+  }
+
+  .contact-link:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 15px #ff4da6;
+    text-decoration: none;
+    color: #1a1a1a;
+  }
+
+  /* İletişim formu */
+  .contact-form {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    padding: 30px;
+    border: 2px solid #ff4da6;
+    margin-top: 30px;
+  }
+
+  .form-title {
+    color: #ff4da6;
+    font-weight: 700;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+
+  .form-group label {
+    font-weight: 600;
+    color: #ffc0d1;
+    margin-bottom: 8px;
+    display: block;
+  }
+
+  .form-control {
+    background-color: #1a1a1a;
+    border: 2px solid #ff4da6;
+    color: #fff;
+    border-radius: 8px;
+    transition: border-color 0.3s ease;
+    padding: 12px;
+    width: 100%;
+    margin-bottom: 15px;
+  }
+
+  .form-control:focus {
+    border-color: #ff85c1;
+    box-shadow: 0 0 8px #ff85c1;
+    background-color: #2a2a2a;
+    color: #fff;
+    outline: none;
+  }
+
+  textarea.form-control {
+    min-height: 120px;
+    resize: vertical;
+  }
+
+  .btn-send {
+    background: linear-gradient(45deg, #ff4da6, #ff85c1);
+    color: #1a1a1a;
+    padding: 12px 30px;
+    border-radius: 25px;
+    border: none;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 15px #ff4da6cc;
+    width: 100%;
+  }
+
+  .btn-send:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 25px #ff4da6;
+  }
+
+  /* Responsive */
+  @@media (max-width: 768px) {
+    .contact-container {
+      padding: 20px;
+      margin: 15px;
+    }
+    
+    .contact-title {
+      font-size: 2rem;
+    }
+    
+    .contact-grid {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+  }
+</style>
+
+<div class="contact-container">
+  <h1 class="contact-title">İletişim</h1>
+  
+  <div class="contact-grid">
+    <!-- E-posta Kartı -->
+    <div class="contact-card">
+      <div class="contact-icon">📧</div>
+      <h3>E-posta</h3>
+      <div class="contact-info">
+        Benimle doğrudan iletişime geçin
+      </div>
+      <a href="mailto:senalofca@gmail.com" class="contact-link">
+        senalofca@gmail.com
+      </a>
+    </div>
+
+    <!-- LinkedIn Kartı -->
+    <div class="contact-card">
+      <div class="contact-icon">💼</div>
+      <h3>LinkedIn</h3>
+      <div class="contact-info">
+        Profesyonel ağımda beni takip edin
+      </div>
+      <a href="https://www.linkedin.com/in/sena-biriktir-99b22534a/" target="_blank" class="contact-link">
+        LinkedIn Profilim
+      </a>
+    </div>
+
+    <!-- GitHub Kartı -->
+    <div class="contact-card">
+      <div class="contact-icon">💻</div>
+      <h3>GitHub</h3>
+      <div class="contact-info">
+        Projelerimi ve kodlarımı inceleyin
+      </div>
+      <a href="#" target="_blank" class="contact-link">
+        GitHub Profilim
+      </a>
+    </div>
+
+    <!-- Sosyal Medya Kartı -->
+    <div class="contact-card">
+      <div class="contact-icon">📱</div>
+      <h3>Sosyal Medya</h3>
+      <div class="contact-info">
+        Kullanıcı adı: lofca86887<br>
+        Alternatif: senalofca0
+      </div>
+      <a href="#" class="contact-link">
+        Takip Et
+      </a>
+    </div>
+  </div>
+
+  <!-- İletişim Formu -->
+  <div class="contact-form">
+    <h2 class="form-title">Mesaj Gönder</h2>
+    <form>
+      <div class="form-group">
+        <label for="name">Adınız Soyadınız</label>
+        <input type="text" id="name" name="name" class="form-control" required>
+      </div>
+      
+      <div class="form-group">
+        <label for="email">E-posta Adresiniz</label>
+        <input type="email" id="email" name="email" class="form-control" required>
+      </div>
+      
+      <div class="form-group">
+        <label for="subject">Konu</label>
+        <input type="text" id="subject" name="subject" class="form-control" required>
+      </div>
+      
+      <div class="form-group">
+        <label for="message">Mesajınız</label>
+        <textarea id="message" name="message" class="form-control" required 
+                  placeholder="Merhaba Sena, ..."></textarea>
+      </div>
+      
+      <button type="submit" class="btn-send">
+        Mesaj Gönder 📨
+      </button>
+    </form>
+  </div>
+</div>

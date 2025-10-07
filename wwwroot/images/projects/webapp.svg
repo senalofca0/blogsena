@@ -1,0 +1,103 @@
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e1e1e;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#2a2a2a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a1a1a;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="cardGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#333;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#555;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ff4da6;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#ff85c1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff4da6;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="url(#bgGradient)"/>
+  
+  <!-- Browser Window -->
+  <rect x="20" y="40" width="360" height="220" rx="10" fill="url(#cardGradient)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+  
+  <!-- Browser Header -->
+  <rect x="20" y="40" width="360" height="30" rx="10" fill="#444"/>
+  <rect x="20" y="55" width="360" height="15" fill="url(#cardGradient)"/>
+  
+  <!-- Browser Dots -->
+  <circle cx="35" cy="55" r="4" fill="#ff5f56"/>
+  <circle cx="50" cy="55" r="4" fill="#ffbd2e"/>
+  <circle cx="65" cy="55" r="4" fill="#27ca3f"/>
+  
+  <!-- URL Bar -->
+  <rect x="90" y="47" width="200" height="16" rx="8" fill="#2a2a2a" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+  <text x="95" y="58" font-family="Arial, sans-serif" font-size="10" fill="#aaa">app.example.com</text>
+  
+  <!-- Main Content Area -->
+  <rect x="35" y="85" width="330" height="160" rx="5" fill="#1e1e1e"/>
+  
+  <!-- Sidebar -->
+  <rect x="45" y="95" width="60" height="140" rx="5" fill="#2a2a2a" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+  <rect x="50" y="105" width="50" height="20" rx="3" fill="url(#accentGradient)"/>
+  <text x="75" y="117" font-family="Arial, sans-serif" font-size="8" fill="white" text-anchor="middle" font-weight="bold">MENU</text>
+  
+  <!-- Menu Items -->
+  <rect x="50" y="135" width="45" height="8" rx="4" fill="#555"/>
+  <rect x="50" y="150" width="40" height="8" rx="4" fill="#444"/>
+  <rect x="50" y="165" width="42" height="8" rx="4" fill="#444"/>
+  <rect x="50" y="180" width="38" height="8" rx="4" fill="#444"/>
+  <rect x="50" y="195" width="44" height="8" rx="4" fill="#444"/>
+  
+  <!-- Main Content -->
+  <rect x="120" y="95" width="235" height="140" rx="5" fill="#1a1a1a"/>
+  
+  <!-- Header -->
+  <rect x="130" y="105" width="215" height="25" rx="3" fill="url(#accentGradient)"/>
+  <text x="237" y="120" font-family="Arial, sans-serif" font-size="10" fill="white" text-anchor="middle" font-weight="bold">DASHBOARD</text>
+  
+  <!-- Stats Cards -->
+  <rect x="135" y="140" width="65" height="40" rx="5" fill="url(#cardGradient)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+  <text x="167" y="155" font-family="Arial, sans-serif" font-size="12" fill="#ff4da6" text-anchor="middle" font-weight="bold">1,234</text>
+  <text x="167" y="170" font-family="Arial, sans-serif" font-size="7" fill="#aaa" text-anchor="middle">USERS</text>
+  
+  <rect x="210" y="140" width="65" height="40" rx="5" fill="url(#cardGradient)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+  <text x="242" y="155" font-family="Arial, sans-serif" font-size="12" fill="#ff4da6" text-anchor="middle" font-weight="bold">567</text>
+  <text x="242" y="170" font-family="Arial, sans-serif" font-size="7" fill="#aaa" text-anchor="middle">ORDERS</text>
+  
+  <rect x="285" y="140" width="65" height="40" rx="5" fill="url(#cardGradient)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+  <text x="317" y="155" font-family="Arial, sans-serif" font-size="12" fill="#ff4da6" text-anchor="middle" font-weight="bold">89%</text>
+  <text x="317" y="170" font-family="Arial, sans-serif" font-size="7" fill="#aaa" text-anchor="middle">SUCCESS</text>
+  
+  <!-- Chart Area -->
+  <rect x="135" y="190" width="215" height="35" rx="5" fill="#2a2a2a" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+  
+  <!-- Chart Bars -->
+  <rect x="145" y="210" width="8" height="10" fill="url(#accentGradient)"/>
+  <rect x="160" y="205" width="8" height="15" fill="url(#accentGradient)"/>
+  <rect x="175" y="200" width="8" height="20" fill="url(#accentGradient)"/>
+  <rect x="190" y="208" width="8" height="12" fill="url(#accentGradient)"/>
+  <rect x="205" y="195" width="8" height="25" fill="url(#accentGradient)"/>
+  <rect x="220" y="202" width="8" height="18" fill="url(#accentGradient)"/>
+  <rect x="235" y="198" width="8" height="22" fill="url(#accentGradient)"/>
+  <rect x="250" y="205" width="8" height="15" fill="url(#accentGradient)"/>
+  <rect x="265" y="200" width="8" height="20" fill="url(#accentGradient)"/>
+  <rect x="280" y="210" width="8" height="10" fill="url(#accentGradient)"/>
+  <rect x="295" y="195" width="8" height="25" fill="url(#accentGradient)"/>
+  <rect x="310" y="208" width="8" height="12" fill="url(#accentGradient)"/>
+  <rect x="325" y="202" width="8" height="18" fill="url(#accentGradient)"/>
+  
+  <!-- Decorative Elements -->
+  <circle cx="50" cy="280" r="3" fill="url(#accentGradient)" opacity="0.6"/>
+  <circle cx="350" cy="280" r="2" fill="url(#accentGradient)" opacity="0.4"/>
+  <circle cx="380" cy="50" r="2" fill="url(#accentGradient)" opacity="0.5"/>
+  
+  <!-- App Icon -->
+  <circle cx="350" cy="110" r="12" fill="url(#accentGradient)"/>
+  <rect x="345" y="105" width="10" height="10" rx="2" fill="white"/>
+  <rect x="347" y="107" width="2" height="2" fill="#ff4da6"/>
+  <rect x="351" y="107" width="2" height="2" fill="#ff4da6"/>
+  <rect x="347" y="111" width="2" height="2" fill="#ff4da6"/>
+  <rect x="351" y="111" width="2" height="2" fill="#ff4da6"/>
+</svg>

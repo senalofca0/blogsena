@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <meta name="description" content="Sena Biriktir'in kişisel teknoloji ve yazılım blogu" />
+
+  <title>Sena Biriktir | Blog</title>
+
+  <!-- Font & CSS -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+  <link rel="stylesheet" href="/css/bootstrap.css" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/enhanced-cards.css" />
+  <link rel="stylesheet" href="/css/animations.css" />
+
+<style>
+/* Genel Stil */
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: linear-gradient(135deg, #1a1a1a 40%, #0e0e0e 60%);
+  color: #f5f5f5;
+  overflow-x: hidden;
+  position: relative;
+  min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+  background-color: rgba(40, 40, 40, 0.95);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.navbar a, .btn {
+  color: #f5f5f5 !important;
+  transition: color 0.3s ease;
+}
+
+.navbar a:hover, .btn:hover {
+  color: #d3d3d3 !important;
+}
+
+.navbar-brand span {
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 28px;
+  text-shadow: 0 0 4px #888;
+}
+
+/* Hero Bölümü */
+.hero_section {
+  background: linear-gradient(135deg, #2a2a2a 30%, #1e1e1e 70%);
+  box-shadow: 0 0 16px #000 inset;
+  border-radius: 20px;
+  padding: 150px 0;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.hero_section h1 {
+  font-size: 3rem;
+  color: #fff;
+  margin-bottom: 0.5em;
+  text-shadow: 0 0 8px #555, 0 0 14px #000;
+}
+
+/* Typing effect - Sürekli döngü */
+.typing-effect {
+  font-weight: 600;
+  font-size: 1.3rem;
+  color: #d3d3d3;
+  text-shadow: 0 0 4px #999;
+  border-right: 2px solid #aaa;
+  white-space: nowrap;
+  overflow: hidden;
+  display: inline-block;
+  padding-right: 5px;
+  width: 0;
+  animation: typing 4s steps(40) infinite, blink 0.75s step-end infinite;
+}
+
+@keyframes typing {
+  0% { width: 0; }
+  50% { width: 100%; }
+  100% { width: 0; }
+}
+
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+
+/* Kartlar - Enhanced cards.css dosyasından alınacak */
+
+/* Butonlar */
+.btn-primary {
+  background-color: #333;
+  border-color: #333;
+  box-shadow: 0 0 6px #111;
+  color: #fff;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #555;
+  box-shadow: 0 0 12px #333;
+  color: #fff;
+}
+
+.btn-outline-light {
+  border-color: #aaa;
+  color: #aaa;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-light:hover {
+  color: #fff;
+  border-color: #888;
+  background-color: transparent;
+}
+
+/* Kelebek - Arka planda hareket */
+.butterfly {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  background-image: url('/images/butterfly.svg');
+  background-size: contain;
+  background-repeat: no-repeat;
+  pointer-events: none;
+  z-index: 1;
+  animation: flap 1.3s ease-in-out infinite;
+  filter: drop-shadow(0 0 5px #aaa);
+  transition: filter 0.3s ease;
+  will-change: transform, top, left;
+  opacity: 0.7;
+}
+
+.butterfly:hover {
+  filter: drop-shadow(0 0 12px #fff);
+}
+</style>
+</head>
+
+<body>
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <span>Sena's Blog</span>
+      </a>
+      
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ml-auto">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">Anasayfa</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="projects.html">Projeler</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">Hakkımda</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">İletişim</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Bölümü -->
+  <section class="hero_section">
+    <div class="container">
+      <h1>Hakkımda</h1>
+      <p>Yazılım tutkunu, teknoloji meraklısı, sürekli öğrenen</p>
+    </div>
+  </section>
+
+  <!-- Hakkımda Bölümü -->
+  <section id="about" class="container mt-5">
+    <h2 class="text-center mb-4">Hakkımda</h2>
+    <div class="row align-items-center mb-5">
+      <div class="col-md-4 text-center">
+        <div style="width: 200px; height: 200px; border-radius: 50%; background: linear-gradient(135deg, #2a2a2a 30%, #1e1e1e 70%); display: flex; align-items: center; justify-content: center; margin: 0 auto 30px; border: 3px solid #333; box-shadow: 0 0 20px rgba(0, 0, 0, 0.5); transition: all 0.3s ease;">
+          <i class="fas fa-user" style="font-size: 4rem; color: #aaa;"></i>
+        </div>
+      </div>
+      <div class="col-md-8">
+        <div class="card">
+          <div class="card-body">
+            <h3 class="card-title">Merhaba, Ben Sena!</h3>
+            <p class="card-text">
+              Yazılım geliştirme alanında tutkulu bir profesyonelim. Backend teknolojileri,
+              yapay zeka ve modern web geliştirme konularında uzmanlaşmaya odaklanıyorum.
+              Sürekli öğrenmeye ve kendimi geliştirmeye olan inancımla, teknolojinin
+              hayatımızı nasıl daha iyi hale getirebileceğini keşfetmeye devam ediyorum.
+            </p>
+            <p class="card-text">
+              C# ve Python dillerinde deneyimli olup, ASP.NET Core, Entity Framework,
+              ve çeşitli AI/ML kütüphaneleri ile projeler geliştiriyorum. Aynı zamanda
+              bu blog aracılığıyla öğrendiklerimi paylaşmayı ve teknoloji topluluğuna
+              katkıda bulunmayı seviyorum.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Yeteneklerim -->
+    <h3 class="text-center mb-4" style="color: #fff; font-weight: 700; text-shadow: 0 0 4px #555;">Yeteneklerim</h3>
+    <div class="row mb-5">
+      <div class="col-md-6 col-lg-3 mb-4">
+        <div class="card text-center" style="padding: 25px;">
+          <div style="font-size: 2.5rem; color: #aaa; margin-bottom: 15px;">
+            <i class="fas fa-code"></i>
+          </div>
+          <h4 style="font-size: 1.2rem; font-weight: 700; color: #fff; margin-bottom: 10px;">Backend Geliştirme</h4>
+          <p style="font-size: 0.9rem; color: #d3d3d3; line-height: 1.5;">
+            C#, ASP.NET Core, Entity Framework ile güçlü ve ölçeklenebilir backend sistemleri geliştiriyorum.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3 mb-4">
+        <div class="card text-center" style="padding: 25px;">
+          <div style="font-size: 2.5rem; color: #aaa; margin-bottom: 15px;">
+            <i class="fab fa-python"></i>
+          </div>
+          <h4 style="font-size: 1.2rem; font-weight: 700; color: #fff; margin-bottom: 10px;">Python & AI</h4>
+          <p style="font-size: 0.9rem; color: #d3d3d3; line-height: 1.5;">
+            Python ile veri analizi, makine öğrenmesi ve yapay zeka uygulamaları geliştiriyorum.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3 mb-4">
+        <div class="card text-center" style="padding: 25px;">
+          <div style="font-size: 2.5rem; color: #aaa; margin-bottom: 15px;">
+            <i class="fas fa-database"></i>
+          </div>
+          <h4 style="font-size: 1.2rem; font-weight: 700; color: #fff; margin-bottom: 10px;">Veritabanı</h4>
+          <p style="font-size: 0.9rem; color: #d3d3d3; line-height: 1.5;">
+            SQL Server, PostgreSQL ve NoSQL veritabanları ile veri yönetimi ve optimizasyon.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3 mb-4">
+        <div class="card text-center" style="padding: 25px;">
+          <div style="font-size: 2.5rem; color: #aaa; margin-bottom: 15px;">
+            <i class="fas fa-globe"></i>
+          </div>
+          <h4 style="font-size: 1.2rem; font-weight: 700; color: #fff; margin-bottom: 10px;">Web Teknolojileri</h4>
+          <p style="font-size: 0.9rem; color: #d3d3d3; line-height: 1.5;">
+            HTML5, CSS3, JavaScript ve modern web framework'leri ile kullanıcı dostu arayüzler.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Kariyer Timeline -->
+    <h3 class="text-center mb-4" style="color: #fff; font-weight: 700; text-shadow: 0 0 4px #555;">Kariyerim</h3>
+    <div style="position: relative; margin: 30px 0;">
+      <div style="content: ''; position: absolute; left: 50%; top: 0; bottom: 0; width: 2px; background: linear-gradient(to bottom, #333, #555, #333); transform: translateX(-50%);"></div>
+
+      <div class="row mb-4">
+        <div class="col-md-6">
+          <div class="card" style="margin-left: auto; margin-right: 20px;">
+            <div class="card-body">
+              <span style="background-color: #333; color: #fff; padding: 5px 15px; border-radius: 15px; font-size: 0.8rem; font-weight: 600;">2024 - Devam Ediyor</span>
+              <h4 style="font-size: 1.1rem; font-weight: 700; color: #fff; margin: 10px 0 8px;">Senior Backend Developer</h4>
+              <p style="font-size: 0.9rem; color: #d3d3d3; line-height: 1.5;">
+                ASP.NET Core ve mikroservis mimarisi ile enterprise seviye uygulamalar geliştiriyorum.
+                AI entegrasyonları ve performans optimizasyonu konularında uzmanlaşıyorum.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6"></div>
+      </div>
+
+      <div class="row mb-4">
+        <div class="col-md-6"></div>
+        <div class="col-md-6">
+          <div class="card" style="margin-left: 20px; margin-right: auto;">
+            <div class="card-body">
+              <span style="background-color: #333; color: #fff; padding: 5px 15px; border-radius: 15px; font-size: 0.8rem; font-weight: 600;">2022 - 2024</span>
+              <h4 style="font-size: 1.1rem; font-weight: 700; color: #fff; margin: 10px 0 8px;">Full-Stack Developer</h4>
+              <p style="font-size: 0.9rem; color: #d3d3d3; line-height: 1.5;">
+                Web uygulamaları geliştirme, veritabanı tasarımı ve API geliştirme konularında
+                deneyim kazandım. Çeşitli e-ticaret ve blog projelerinde yer aldım.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- İletişim Bilgileri -->
+    <h3 class="text-center mb-4" style="color: #fff; font-weight: 700; text-shadow: 0 0 4px #555;">Benimle İletişime Geçin</h3>
+    <div class="text-center mb-5">
+      <a href="mailto:lofcasena@gmail.com" style="background-color: #333; border-color: #333; box-shadow: 0 0 6px #111; color: #fff; font-weight: 600; transition: all 0.3s ease; padding: 10px 20px; border-radius: 25px; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; margin: 5px;">
+        <i class="fas fa-envelope"></i> Email
+      </a>
+      <a href="https://github.com/senalofca0" target="_blank" style="background-color: #333; border-color: #333; box-shadow: 0 0 6px #111; color: #fff; font-weight: 600; transition: all 0.3s ease; padding: 10px 20px; border-radius: 25px; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; margin: 5px;">
+        <i class="fab fa-github"></i> GitHub
+      </a>
+      <a href="https://www.linkedin.com/in/sena-biriktir-99b22534a/" target="_blank" style="background-color: #333; border-color: #333; box-shadow: 0 0 6px #111; color: #fff; font-weight: 600; transition: all 0.3s ease; padding: 10px 20px; border-radius: 25px; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; margin: 5px;">
+        <i class="fab fa-linkedin"></i> LinkedIn
+      </a>
+      <a href="https://x.com/lofca86887" target="_blank" style="background-color: #333; border-color: #333; box-shadow: 0 0 6px #111; color: #fff; font-weight: 600; transition: all 0.3s ease; padding: 10px 20px; border-radius: 25px; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; margin: 5px;">
+        <i class="fab fa-x-twitter"></i> X
+      </a>
+    </div>
+  </section>
+
+
+
+  <script src="/js/jquery-3.4.1.min.js"></script>
+  <script src="/js/bootstrap.js"></script>
+
+  <script>
+    const butterflyCount = 10;
+    const butterflies = [];
+
+    function createButterfly() {
+      const butterfly = document.createElement('div');
+      butterfly.classList.add('butterfly');
+
+      butterfly.style.top = Math.random() * (window.innerHeight - 60) + 'px';
+      butterfly.style.left = Math.random() * (window.innerWidth - 60) + 'px';
+
+      butterfly.speedX = (Math.random() * 1.5 + 0.5) * (Math.random() < 0.5 ? 1 : -1);
+      butterfly.speedY = (Math.random() * 0.8 + 0.2) * (Math.random() < 0.5 ? 1 : -1);
+
+      document.body.appendChild(butterfly);
+      butterflies.push(butterfly);
+    }
+
+    function moveButterflies() {
+      butterflies.forEach(b => {
+        let top = parseFloat(b.style.top);
+        let left = parseFloat(b.style.left);
+
+        top += b.speedY;
+        left += b.speedX;
+
+        if (top <= 0) {
+          top = 0;
+          b.speedY = -b.speedY;
+        }
+        if (top >= window.innerHeight - 60) {
+          top = window.innerHeight - 60;
+          b.speedY = -b.speedY;
+        }
+        if (left <= 0) {
+          left = 0;
+          b.speedX = -b.speedX;
+        }
+        if (left >= window.innerWidth - 60) {
+          left = window.innerWidth - 60;
+          b.speedX = -b.speedX;
+        }
+
+        const sway = Math.sin(Date.now() / 1000 + left / 50) * 3;
+
+        b.style.top = (top + sway * 0.3) + 'px';
+        b.style.left = left + 'px';
+
+        if (b.speedX > 0) {
+          b.style.transform = `scaleX(1) rotate(${sway}deg)`;
+        } else {
+          b.style.transform = `scaleX(-1) rotate(${-sway}deg)`;
+        }
+      });
+
+      requestAnimationFrame(moveButterflies);
+    }
+
+    for (let i = 0; i < butterflyCount; i++) {
+      createButterfly();
+    }
+
+    moveButterflies();
+  </script>
+</body>
+</html>

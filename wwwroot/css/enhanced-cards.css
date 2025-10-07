@@ -1,0 +1,294 @@
+/* Enhanced Card Styles - Modern & Aesthetic Design */
+
+/* Global Card Base Styles */
+.card {
+  background: linear-gradient(145deg, #1e1e1e 0%, #2a2a2a 50%, #1a1a1a 100%);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 25px !important; /* More oval/rounded corners */
+  box-shadow: 
+    0 8px 32px rgba(0, 0, 0, 0.4),
+    0 2px 8px rgba(0, 0, 0, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+  position: relative;
+  overflow: hidden;
+  backdrop-filter: blur(10px);
+}
+
+/* Card Hover Effects */
+.card:hover {
+  transform: translateY(-12px) scale(1.02);
+  box-shadow: 
+    0 20px 40px rgba(0, 0, 0, 0.6),
+    0 8px 16px rgba(0, 0, 0, 0.3),
+    0 0 0 1px rgba(255, 255, 255, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Card Glow Effect */
+.card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(45deg, 
+    transparent 30%, 
+    rgba(255, 255, 255, 0.03) 50%, 
+    transparent 70%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  border-radius: 25px;
+  pointer-events: none;
+}
+
+.card:hover::before {
+  opacity: 1;
+}
+
+/* Card Body Enhanced */
+.card-body {
+  padding: 2rem;
+  position: relative;
+  z-index: 2;
+}
+
+/* Card Header Enhanced */
+.card-header {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05));
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 25px 25px 0 0 !important;
+  padding: 1.5rem 2rem;
+  backdrop-filter: blur(5px);
+}
+
+/* Card Footer Enhanced */
+.card-footer {
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.1));
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 0 0 25px 25px !important;
+  padding: 1.5rem 2rem;
+}
+
+/* Card Title Enhanced */
+.card-title {
+  color: #ffffff;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  position: relative;
+}
+
+/* Card Text Enhanced */
+.card-text {
+  color: #e0e0e0;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+/* Project Cards - Special Enhanced Version */
+.project-card {
+  background: linear-gradient(145deg, #1e1e1e 0%, #2a2a2a 50%, #1a1a1a 100%);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 30px !important; /* Even more rounded for projects */
+  box-shadow: 
+    0 10px 40px rgba(0, 0, 0, 0.5),
+    0 4px 12px rgba(0, 0, 0, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  transition: all 0.5s cubic-bezier(0.25, 0.8, 0.25, 1);
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 2rem;
+}
+
+.project-card:hover {
+  transform: translateY(-15px) scale(1.03);
+  box-shadow: 
+    0 25px 50px rgba(0, 0, 0, 0.7),
+    0 10px 20px rgba(0, 0, 0, 0.4),
+    0 0 0 2px rgba(255, 255, 255, 0.2),
+    inset 0 2px 0 rgba(255, 255, 255, 0.2);
+}
+
+/* Project Card Top Accent */
+.project-card::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, 
+    #ff4da6 0%, 
+    #ff85c1 25%, 
+    #ffb3d1 50%, 
+    #ff85c1 75%, 
+    #ff4da6 100%);
+  border-radius: 30px 30px 0 0;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.project-card:hover::after {
+  opacity: 1;
+}
+
+/* Admin Cards - Special Enhanced Version */
+.admin-card {
+  background: linear-gradient(145deg, 
+    rgba(40, 40, 40, 0.95) 0%, 
+    rgba(50, 50, 50, 0.9) 50%, 
+    rgba(30, 30, 30, 0.95) 100%);
+  border-radius: 28px !important;
+  padding: 2.5rem;
+  margin-bottom: 2rem;
+  box-shadow: 
+    0 12px 35px rgba(0, 0, 0, 0.4),
+    0 4px 10px rgba(0, 0, 0, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 77, 166, 0.2);
+  transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.admin-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 
+    0 20px 45px rgba(255, 77, 166, 0.3),
+    0 8px 15px rgba(0, 0, 0, 0.3),
+    0 0 0 2px rgba(255, 77, 166, 0.4);
+  border-color: rgba(255, 77, 166, 0.5);
+}
+
+/* Image Cards - Enhanced for project images */
+.project-image {
+  height: 220px;
+  background: linear-gradient(135deg, #333 0%, #555 50%, #333 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #aaa;
+  font-size: 3.5rem;
+  position: relative;
+  overflow: hidden;
+  border-radius: 30px 30px 0 0;
+  transition: all 0.4s ease;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.project-card:hover .project-image {
+  transform: scale(1.05);
+}
+
+/* Real Image Overlay */
+.project-image.has-image {
+  background-color: #1a1a1a;
+}
+
+.project-image.has-image::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(0, 0, 0, 0.3) 0%,
+    rgba(0, 0, 0, 0.1) 50%,
+    rgba(0, 0, 0, 0.3) 100%
+  );
+  z-index: 1;
+}
+
+.project-image.has-image i {
+  display: none;
+}
+
+/* Image hover effect */
+.project-card:hover .project-image.has-image::before {
+  background: linear-gradient(
+    135deg,
+    rgba(0, 0, 0, 0.2) 0%,
+    rgba(0, 0, 0, 0.05) 50%,
+    rgba(0, 0, 0, 0.2) 100%
+  );
+}
+
+/* Shimmer Effect for Cards */
+@keyframes shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+.card-shimmer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(90deg, 
+    transparent 0%, 
+    rgba(255, 255, 255, 0.1) 50%, 
+    transparent 100%);
+  transform: translateX(-100%);
+  animation: shimmer 2s infinite;
+  border-radius: 25px;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .card {
+    border-radius: 20px !important;
+    margin-bottom: 1.5rem;
+  }
+  
+  .project-card {
+    border-radius: 22px !important;
+  }
+  
+  .admin-card {
+    border-radius: 20px !important;
+    padding: 2rem;
+  }
+  
+  .card-body {
+    padding: 1.5rem;
+  }
+}
+
+/* Card Animation Classes */
+.card-fade-in {
+  animation: cardFadeIn 0.6s ease-out;
+}
+
+@keyframes cardFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Glass Effect for Special Cards */
+.card-glass {
+  background: rgba(30, 30, 30, 0.7) !important;
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.card-glass:hover {
+  background: rgba(40, 40, 40, 0.8) !important;
+  backdrop-filter: blur(20px);
+}

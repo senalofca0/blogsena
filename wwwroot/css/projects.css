@@ -1,0 +1,135 @@
+/* Additional CSS for Projects Page - Built on existing design foundation */
+
+/* Project-specific card enhancements using existing .card base */
+.project-card {
+  /* Inherits from existing .card class */
+  background-color: #1e1e1e;
+  color: #e0e0e0;
+  border: 1px solid #333;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 10px;
+  box-shadow: 0 0 6px #222;
+  margin-bottom: 30px;
+}
+
+.project-card:hover {
+  /* Same hover effect as existing .card:hover */
+  transform: translateY(-6px);
+  box-shadow: 0 0 12px #555;
+}
+
+/* Project image placeholder using existing gradient patterns */
+.project-image {
+  height: 200px;
+  background: linear-gradient(135deg, #2a2a2a 30%, #1e1e1e 70%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #aaa;
+  font-size: 3rem;
+  border-radius: 10px 10px 0 0;
+}
+
+/* Tech tags using existing color scheme */
+.tech-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 15px 0;
+}
+
+.tech-tag {
+  background-color: #333; /* Same as existing btn-primary background */
+  color: #d3d3d3;
+  padding: 4px 12px;
+  border-radius: 15px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  border: 1px solid #555;
+  transition: all 0.3s ease;
+}
+
+.tech-tag:hover {
+  background-color: #555; /* Same as existing btn-primary:hover */
+  color: #fff;
+}
+
+/* Project links container */
+.project-links {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+/* Filter buttons using existing button foundation */
+.filter-section {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.filter-btn {
+  /* Based on existing .btn-primary styles */
+  background-color: #333;
+  border-color: #333;
+  box-shadow: 0 0 6px #111;
+  color: #fff;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  margin: 5px;
+  padding: 8px 20px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  /* Same hover effect as existing .btn-primary:hover */
+  background-color: #555;
+  box-shadow: 0 0 12px #333;
+  color: #fff;
+}
+
+/* Navigation active state */
+.nav-link.active {
+  color: #fff !important;
+  font-weight: 700;
+}
+
+/* Responsive adjustments following existing patterns */
+@media (max-width: 768px) {
+  .filter-btn {
+    display: block;
+    margin: 5px auto;
+    width: 200px;
+  }
+  
+  .project-links {
+    flex-direction: column;
+  }
+  
+  .tech-tags {
+    justify-content: center;
+  }
+}
+
+/* Additional utility classes following existing naming conventions */
+.btn-sm {
+  padding: 6px 16px;
+  font-size: 0.9rem;
+}
+
+/* Project grid enhancements */
+.project-grid {
+  margin-bottom: 50px;
+}
+
+/* Fade animation for filtered items */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.project-card.fade-in {
+  animation: fadeIn 0.5s ease;
+}

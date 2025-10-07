@@ -1,0 +1,78 @@
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e1e1e;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#2a2a2a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a1a1a;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="cardGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#333;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#555;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ff4da6;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#ff85c1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff4da6;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="url(#bgGradient)"/>
+  
+  <!-- Browser Window -->
+  <rect x="20" y="40" width="360" height="220" rx="10" fill="url(#cardGradient)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+  
+  <!-- Browser Header -->
+  <rect x="20" y="40" width="360" height="30" rx="10" fill="#444"/>
+  <rect x="20" y="55" width="360" height="15" fill="url(#cardGradient)"/>
+  
+  <!-- Browser Dots -->
+  <circle cx="35" cy="55" r="4" fill="#ff5f56"/>
+  <circle cx="50" cy="55" r="4" fill="#ffbd2e"/>
+  <circle cx="65" cy="55" r="4" fill="#27ca3f"/>
+  
+  <!-- URL Bar -->
+  <rect x="90" y="47" width="200" height="16" rx="8" fill="#2a2a2a" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+  <text x="95" y="58" font-family="Arial, sans-serif" font-size="10" fill="#aaa">shop.example.com</text>
+  
+  <!-- Main Content Area -->
+  <rect x="35" y="85" width="330" height="160" rx="5" fill="#1e1e1e"/>
+  
+  <!-- Header -->
+  <rect x="45" y="95" width="310" height="25" rx="3" fill="url(#accentGradient)"/>
+  <text x="200" y="110" font-family="Arial, sans-serif" font-size="12" fill="white" text-anchor="middle" font-weight="bold">E-COMMERCE STORE</text>
+  
+  <!-- Product Cards -->
+  <rect x="55" y="135" width="80" height="90" rx="5" fill="url(#cardGradient)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+  <rect x="55" y="135" width="80" height="50" rx="5" fill="#333"/>
+  <rect x="65" y="145" width="60" height="30" rx="3" fill="#555"/>
+  <text x="95" y="162" font-family="Arial, sans-serif" font-size="8" fill="#ff4da6" text-anchor="middle">PRODUCT</text>
+  <text x="95" y="200" font-family="Arial, sans-serif" font-size="9" fill="white" text-anchor="middle">$29.99</text>
+  <rect x="65" y="210" width="60" height="10" rx="5" fill="url(#accentGradient)"/>
+  
+  <rect x="155" y="135" width="80" height="90" rx="5" fill="url(#cardGradient)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+  <rect x="155" y="135" width="80" height="50" rx="5" fill="#333"/>
+  <rect x="165" y="145" width="60" height="30" rx="3" fill="#555"/>
+  <text x="195" y="162" font-family="Arial, sans-serif" font-size="8" fill="#ff4da6" text-anchor="middle">PRODUCT</text>
+  <text x="195" y="200" font-family="Arial, sans-serif" font-size="9" fill="white" text-anchor="middle">$39.99</text>
+  <rect x="165" y="210" width="60" height="10" rx="5" fill="url(#accentGradient)"/>
+  
+  <rect x="255" y="135" width="80" height="90" rx="5" fill="url(#cardGradient)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+  <rect x="255" y="135" width="80" height="50" rx="5" fill="#333"/>
+  <rect x="265" y="145" width="60" height="30" rx="3" fill="#555"/>
+  <text x="295" y="162" font-family="Arial, sans-serif" font-size="8" fill="#ff4da6" text-anchor="middle">PRODUCT</text>
+  <text x="295" y="200" font-family="Arial, sans-serif" font-size="9" fill="white" text-anchor="middle">$49.99</text>
+  <rect x="265" y="210" width="60" height="10" rx="5" fill="url(#accentGradient)"/>
+  
+  <!-- Shopping Cart Icon -->
+  <circle cx="350" cy="110" r="12" fill="url(#accentGradient)"/>
+  <path d="M345 105 L355 105 L354 115 L346 115 Z" fill="white"/>
+  <circle cx="348" cy="118" r="1.5" fill="white"/>
+  <circle cx="352" cy="118" r="1.5" fill="white"/>
+  <text x="358" y="108" font-family="Arial, sans-serif" font-size="10" fill="#ff4da6" font-weight="bold">3</text>
+  
+  <!-- Decorative Elements -->
+  <circle cx="50" cy="280" r="3" fill="url(#accentGradient)" opacity="0.6"/>
+  <circle cx="350" cy="280" r="2" fill="url(#accentGradient)" opacity="0.4"/>
+  <circle cx="380" cy="50" r="2" fill="url(#accentGradient)" opacity="0.5"/>
+</svg>

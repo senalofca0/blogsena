@@ -1,0 +1,263 @@
+@{
+    ViewData["Title"] = "Admin Paneli";
+}
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <title>@ViewData["Title"]</title>
+  
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+  <link rel="stylesheet" href="/css/bootstrap.css" />
+  <link rel="stylesheet" href="/css/style.css" />
+  
+  <style>
+    body {
+      background: linear-gradient(135deg, #1a1a1a 40%, #0e0e0e 60%);
+      color: #f5f5f5;
+      min-height: 100vh;
+      font-family: 'Montserrat', sans-serif;
+    }
+    
+    .admin-header {
+      background: rgba(40, 40, 40, 0.95);
+      padding: 20px 0;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+      margin-bottom: 30px;
+    }
+    
+    .admin-title {
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 2.5rem;
+      text-shadow: 0 0 10px #ff4da6;
+      margin: 0;
+    }
+    
+    .logout-btn {
+      background: linear-gradient(135deg, #dc3545, #c82333);
+      border: none;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+    
+    .logout-btn:hover {
+      background: linear-gradient(135deg, #e74c3c, #dc3545);
+      color: #fff;
+      text-decoration: none;
+      transform: translateY(-2px);
+    }
+    
+    .admin-card {
+      background: rgba(40, 40, 40, 0.95);
+      border-radius: 15px;
+      padding: 30px;
+      margin-bottom: 20px;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+      border: 1px solid #555;
+      transition: all 0.3s ease;
+    }
+    
+    .admin-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 30px rgba(255, 77, 166, 0.2);
+    }
+    
+    .card-icon {
+      font-size: 3rem;
+      color: #ffffff;
+      margin-bottom: 20px;
+      text-shadow: 0 0 10px #ff4da6;
+    }
+    
+    .card-title {
+      color: #fff;
+      font-weight: 600;
+      font-size: 1.5rem;
+      margin-bottom: 15px;
+    }
+    
+    .card-description {
+      color: #ccc;
+      margin-bottom: 20px;
+      line-height: 1.6;
+    }
+    
+    .admin-btn {
+      background: linear-gradient(135deg, #ff4da6, #e03a8a);
+      border: none;
+      color: #fff;
+      padding: 10px 25px;
+      border-radius: 8px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      display: inline-block;
+    }
+    
+    .admin-btn:hover {
+      background: linear-gradient(135deg, #ff79b0, #ff4da6);
+      color: #fff;
+      text-decoration: none;
+      transform: translateY(-2px);
+    }
+    
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-bottom: 30px;
+    }
+    
+    .stat-card {
+      background: rgba(40, 40, 40, 0.95);
+      border-radius: 10px;
+      padding: 20px;
+      text-align: center;
+      border: 1px solid #555;
+    }
+    
+    .stat-number {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: #ff4da6;
+      margin-bottom: 10px;
+    }
+    
+    .stat-label {
+      color: #ccc;
+      font-size: 1rem;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="admin-header">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-8">
+          <h1 class="admin-title">Admin Paneli</h1>
+        </div>
+        <div class="col-md-4 text-right">
+          <a href="/Admin/Logout" class="logout-btn">
+            <i class="fas fa-sign-out-alt"></i> Çıkış Yap
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <!-- İstatistikler -->
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-number">12</div>
+        <div class="stat-label">Blog Yazısı</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">8</div>
+        <div class="stat-label">Proje</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">156</div>
+        <div class="stat-label">Ziyaretçi</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">24</div>
+        <div class="stat-label">Mesaj</div>
+      </div>
+    </div>
+
+    <!-- Yönetim Kartları -->
+    <div class="row">
+      <div class="col-md-6 col-lg-4 mb-4">
+        <div class="admin-card text-center">
+          <div class="card-icon">
+            <i class="fas fa-blog"></i>
+          </div>
+          <h3 class="card-title">Blog Yönetimi</h3>
+          <p class="card-description">
+            Blog yazılarını ekle, düzenle ve yönet. Kategoriler ve etiketler oluştur.
+          </p>
+          <a href="#" class="admin-btn">Yönet</a>
+        </div>
+      </div>
+      
+      <div class="col-md-6 col-lg-4 mb-4">
+        <div class="admin-card text-center">
+          <div class="card-icon">
+            <i class="fas fa-project-diagram"></i>
+          </div>
+          <h3 class="card-title">Proje Yönetimi</h3>
+          <p class="card-description">
+            Projelerini ekle, güncelle ve portföyünü yönet. Demo linklerini düzenle.
+          </p>
+          <a href="#" class="admin-btn">Yönet</a>
+        </div>
+      </div>
+      
+      <div class="col-md-6 col-lg-4 mb-4">
+        <div class="admin-card text-center">
+          <div class="card-icon">
+            <i class="fas fa-envelope"></i>
+          </div>
+          <h3 class="card-title">Mesaj Yönetimi</h3>
+          <p class="card-description">
+            İletişim formundan gelen mesajları görüntüle ve yanıtla.
+          </p>
+          <a href="#" class="admin-btn">Yönet</a>
+        </div>
+      </div>
+      
+      <div class="col-md-6 col-lg-4 mb-4">
+        <div class="admin-card text-center">
+          <div class="card-icon">
+            <i class="fas fa-user-edit"></i>
+          </div>
+          <h3 class="card-title">Profil Yönetimi</h3>
+          <p class="card-description">
+            Kişisel bilgilerini, yeteneklerini ve sosyal medya linklerini güncelle.
+          </p>
+          <a href="#" class="admin-btn">Yönet</a>
+        </div>
+      </div>
+      
+      <div class="col-md-6 col-lg-4 mb-4">
+        <div class="admin-card text-center">
+          <div class="card-icon">
+            <i class="fas fa-chart-bar"></i>
+          </div>
+          <h3 class="card-title">İstatistikler</h3>
+          <p class="card-description">
+            Site ziyaretçi istatistiklerini ve performans verilerini görüntüle.
+          </p>
+          <a href="#" class="admin-btn">Görüntüle</a>
+        </div>
+      </div>
+      
+      <div class="col-md-6 col-lg-4 mb-4">
+        <div class="admin-card text-center">
+          <div class="card-icon">
+            <i class="fas fa-cogs"></i>
+          </div>
+          <h3 class="card-title">Site Ayarları</h3>
+          <p class="card-description">
+            Genel site ayarlarını, tema renklerini ve diğer konfigürasyonları yönet.
+          </p>
+          <a href="#" class="admin-btn">Ayarla</a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="text-center mt-4">
+      <a href="/Home/Index" class="admin-btn">
+        <i class="fas fa-home"></i> Ana Sayfaya Dön
+      </a>
+    </div>
+  </div>
+</body>

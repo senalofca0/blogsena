@@ -1,0 +1,45 @@
+<svg width="50" height="50" viewBox="0 0 50 50" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="codeGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00b894;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#00cec9;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00b894;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#333;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#555;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background Circle -->
+  <circle cx="25" cy="25" r="25" fill="url(#bgGradient)"/>
+
+  <!-- Monitor -->
+  <rect x="10" y="15" width="30" height="20" rx="2" fill="#2d3436" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+  <rect x="12" y="17" width="26" height="16" rx="1" fill="#1a1a1a"/>
+
+  <!-- Code Lines -->
+  <rect x="14" y="19" width="8" height="1.5" rx="0.5" fill="url(#codeGradient)"/>
+  <rect x="24" y="19" width="4" height="1.5" rx="0.5" fill="#74b9ff"/>
+  <rect x="29" y="19" width="6" height="1.5" rx="0.5" fill="#fd79a8"/>
+
+  <rect x="16" y="22" width="6" height="1.5" rx="0.5" fill="#fdcb6e"/>
+  <rect x="24" y="22" width="10" height="1.5" rx="0.5" fill="url(#codeGradient)"/>
+
+  <rect x="14" y="25" width="12" height="1.5" rx="0.5" fill="#e17055"/>
+  <rect x="28" y="25" width="8" height="1.5" rx="0.5" fill="#74b9ff"/>
+
+  <rect x="18" y="28" width="4" height="1.5" rx="0.5" fill="url(#codeGradient)"/>
+  <rect x="24" y="28" width="6" height="1.5" rx="0.5" fill="#fd79a8"/>
+
+  <!-- Brackets -->
+  <text x="13" y="21" font-family="Monaco, monospace" font-size="3" fill="url(#codeGradient)" font-weight="bold">{</text>
+  <text x="36" y="21" font-family="Monaco, monospace" font-size="3" fill="url(#codeGradient)" font-weight="bold">}</text>
+
+  <!-- Monitor Stand -->
+  <rect x="22" y="35" width="6" height="3" rx="1" fill="#636e72"/>
+  <rect x="18" y="38" width="14" height="2" rx="1" fill="#636e72"/>
+
+  <!-- Glow Effect -->
+  <circle cx="25" cy="25" r="24" fill="none" stroke="url(#codeGradient)" stroke-width="0.5" opacity="0.3"/>
+</svg>

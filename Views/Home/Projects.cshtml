@@ -1,0 +1,536 @@
+@{
+    ViewData["Title"] = "Projeler | Sena Biriktir";
+}
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <meta name="description" content="Sena Biriktir'in yazılım projeleri ve portföyü" />
+
+  <title>@ViewData["Title"]</title>
+
+  <!-- Font & CSS -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+  <link rel="stylesheet" href="/css/bootstrap.css" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/animations.css" />
+
+<style>
+/* Genel Stil - Homepage ile aynı */
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: linear-gradient(135deg, #1a1a1a 40%, #0e0e0e 60%);
+  color: #ffffff;
+  overflow-x: hidden;
+  position: relative;
+  min-height: 100vh;
+}
+
+/* Page Header */
+.page-header {
+  background: linear-gradient(135deg, #2a2a2a 30%, #1e1e1e 70%);
+  box-shadow: 0 0 16px #000 inset;
+  border-radius: 20px;
+  padding: 80px 0;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+  margin-bottom: 60px;
+}
+
+.page-header h1 {
+  font-size: 2.5rem;
+  color: #fff;
+  margin-bottom: 0.5em;
+  text-shadow: 0 0 8px #555, 0 0 14px #000;
+  font-weight: 800;
+}
+
+.page-header p {
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: #d3d3d3;
+  text-shadow: 0 0 4px #999;
+}
+
+/* Project Cards Grid */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+/* Project Card - Enhanced version of homepage cards */
+.project-card {
+  background: linear-gradient(135deg, #1e1e1e 0%, #2a2a2a 100%);
+  color: #ffffff;
+  border: 1px solid #333;
+  transition: all 0.4s ease;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+  position: relative;
+}
+
+.project-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #ff4da6, #ff85c1, #ff4da6);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.project-card:hover::before {
+  opacity: 1;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(255, 77, 166, 0.2);
+  border-color: #ff4da6;
+}
+
+.project-image {
+  height: 200px;
+  background: linear-gradient(45deg, #333, #555);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #aaa;
+  font-size: 3rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.project-image::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(45deg, transparent 30%, rgba(255, 77, 166, 0.1) 50%, transparent 70%);
+  transform: translateX(-100%);
+  transition: transform 0.6s ease;
+}
+
+.project-card:hover .project-image::after {
+  transform: translateX(100%);
+}
+
+.project-content {
+  padding: 25px;
+}
+
+.project-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 12px;
+  text-shadow: 0 0 4px #555;
+}
+
+.project-description {
+  color: #ffffff;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.tech-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.tech-tag {
+  background: linear-gradient(45deg, #333, #444);
+  color: #ff4da6;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  border: 1px solid #555;
+  transition: all 0.3s ease;
+}
+
+.tech-tag:hover {
+  background: linear-gradient(45deg, #ff4da6, #ff85c1);
+  color: #1a1a1a;
+  transform: scale(1.05);
+}
+
+.project-links {
+  display: flex;
+  gap: 12px;
+}
+
+.btn-project {
+  background: linear-gradient(45deg, #333, #444);
+  border: 1px solid #555;
+  color: #fff;
+  font-weight: 600;
+  padding: 8px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+}
+
+.btn-project:hover {
+  background: linear-gradient(45deg, #ff4da6, #ff85c1);
+  color: #1a1a1a;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 77, 166, 0.3);
+  text-decoration: none;
+}
+
+.btn-project.btn-secondary {
+  background: linear-gradient(45deg, #2a2a2a, #3a3a3a);
+  border-color: #666;
+}
+
+.btn-project.btn-secondary:hover {
+  background: linear-gradient(45deg, #555, #666);
+  color: #fff;
+}
+
+/* Filter Section */
+.filter-section {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.filter-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.filter-btn {
+  background: linear-gradient(45deg, #2a2a2a, #3a3a3a);
+  border: 1px solid #555;
+  color: #ffffff;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: linear-gradient(45deg, #ff4da6, #ff85c1);
+  color: #1a1a1a;
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@@media (max-width: 768px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .page-header h1 {
+    font-size: 2rem;
+  }
+  
+  .filter-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* Kelebek animasyonu - Homepage ile aynı */
+.butterfly {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  background-image: url('/images/butterfly.svg');
+  background-size: contain;
+  background-repeat: no-repeat;
+  pointer-events: none;
+  z-index: 9999;
+  animation: flap 1.3s ease-in-out infinite;
+  filter: drop-shadow(0 0 5px #aaa);
+  transition: filter 0.3s ease;
+  will-change: transform, top, left;
+}
+
+.butterfly:hover {
+  filter: drop-shadow(0 0 12px #fff);
+}
+</style>
+</head>
+
+<body>
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <h1>Projelerim</h1>
+      <p>Yazılım geliştirme yolculuğumda oluşturduğum projeler ve deneyimlerim</p>
+    </div>
+  </section>
+
+  <!-- Filter Section -->
+  <div class="container">
+    <div class="filter-section">
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">Tümü</button>
+        <button class="filter-btn" data-filter="web">Web Geliştirme</button>
+        <button class="filter-btn" data-filter="backend">Backend</button>
+        <button class="filter-btn" data-filter="ai">Yapay Zeka</button>
+        <button class="filter-btn" data-filter="mobile">Mobil</button>
+      </div>
+    </div>
+
+    <!-- Projects Grid -->
+    <div class="projects-grid" id="projectsGrid">
+      
+      <!-- Sample Project Card 1 -->
+      <div class="project-card" data-category="web backend">
+        <div class="project-image has-image" style="background-image: url('/images/projects/ecommerce.svg');">
+          <i class="fas fa-globe"></i>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">E-Ticaret Platformu</h3>
+          <p class="project-description">
+            Modern bir e-ticaret platformu. Kullanıcı yönetimi, ürün kataloğu, sepet işlemleri ve ödeme entegrasyonu içerir.
+          </p>
+          <div class="tech-stack">
+            <span class="tech-tag">ASP.NET Core</span>
+            <span class="tech-tag">C#</span>
+            <span class="tech-tag">SQL Server</span>
+            <span class="tech-tag">Bootstrap</span>
+          </div>
+          <div class="project-links">
+            <a href="/demo-ecommerce.html" class="btn-project" target="_blank">Canlı Demo</a>
+            <a href="/projects/ecommerce-platform" class="btn-project btn-secondary">Detayları Gör</a>
+            <a href="https://github.com/senalofca0" class="btn-project btn-secondary" target="_blank">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sample Project Card 2 -->
+      <div class="project-card" data-category="ai backend">
+        <div class="project-image has-image" style="background-image: url('/images/projects/api.svg');">
+          <i class="fas fa-robot"></i>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">AI Chatbot API</h3>
+          <p class="project-description">
+            Doğal dil işleme teknolojileri kullanarak geliştirilmiş akıllı chatbot API'si. Çoklu dil desteği ve öğrenme kabiliyeti.
+          </p>
+          <div class="tech-stack">
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">FastAPI</span>
+            <span class="tech-tag">TensorFlow</span>
+            <span class="tech-tag">PostgreSQL</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="btn-project" onclick="alert('AI Chatbot demo yakında aktif olacak!')">Canlı Demo</a>
+            <a href="/projects/ai-chatbot" class="btn-project btn-secondary">Detayları Gör</a>
+            <a href="https://github.com/senalofca0" class="btn-project btn-secondary" target="_blank">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sample Project Card 3 -->
+      <div class="project-card" data-category="web">
+        <div class="project-image has-image" style="background-image: url('/images/projects/blog.svg');">
+          <i class="fas fa-blog"></i>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">Kişisel Blog Sistemi</h3>
+          <p class="project-description">
+            Responsive tasarım ve admin paneli olan modern blog sistemi. Makale yönetimi, kategori sistemi ve yorum özelliği.
+          </p>
+          <div class="tech-stack">
+            <span class="tech-tag">ASP.NET MVC</span>
+            <span class="tech-tag">Entity Framework</span>
+            <span class="tech-tag">JavaScript</span>
+            <span class="tech-tag">CSS3</span>
+          </div>
+          <div class="project-links">
+            <a href="/Home/Index" class="btn-project" target="_blank">Canlı Demo</a>
+            <a href="/projects/blog-system" class="btn-project btn-secondary">Detayları Gör</a>
+            <a href="https://github.com/senalofca0" class="btn-project btn-secondary" target="_blank">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sample Project Card 4 -->
+      <div class="project-card" data-category="web mobile">
+        <div class="project-image has-image" style="background-image: url('/images/projects/webapp.svg');">
+          <i class="fas fa-desktop"></i>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">Web Dashboard</h3>
+          <p class="project-description">
+            Modern ve responsive web dashboard uygulaması. Gerçek zamanlı veri görselleştirme ve kullanıcı yönetimi.
+          </p>
+          <div class="tech-stack">
+            <span class="tech-tag">React</span>
+            <span class="tech-tag">Node.js</span>
+            <span class="tech-tag">MongoDB</span>
+            <span class="tech-tag">Chart.js</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="btn-project">Canlı Demo</a>
+            <a href="#" class="btn-project btn-secondary">Detayları Gör</a>
+            <a href="https://github.com/senalofca0" class="btn-project btn-secondary" target="_blank">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sample Project Card 5 -->
+      <div class="project-card" data-category="mobile">
+        <div class="project-image has-image" style="background-image: url('/images/projects/mobile.svg');">
+          <i class="fas fa-mobile-alt"></i>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">Mobil Uygulama</h3>
+          <p class="project-description">
+            Cross-platform mobil uygulama. iOS ve Android için optimize edilmiş modern kullanıcı arayüzü.
+          </p>
+          <div class="tech-stack">
+            <span class="tech-tag">React Native</span>
+            <span class="tech-tag">TypeScript</span>
+            <span class="tech-tag">Firebase</span>
+            <span class="tech-tag">Redux</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="btn-project">App Store</a>
+            <a href="#" class="btn-project btn-secondary">Detayları Gör</a>
+            <a href="https://github.com/senalofca0" class="btn-project btn-secondary" target="_blank">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sample Project Card 6 -->
+      <div class="project-card" data-category="ai backend">
+        <div class="project-image has-image" style="background-image: url('/images/projects/api.svg');">
+          <i class="fas fa-brain"></i>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">Machine Learning API</h3>
+          <p class="project-description">
+            Yapay zeka destekli REST API. Görüntü işleme ve doğal dil işleme özellikleri içerir.
+          </p>
+          <div class="tech-stack">
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">TensorFlow</span>
+            <span class="tech-tag">FastAPI</span>
+            <span class="tech-tag">Docker</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="btn-project">API Docs</a>
+            <a href="#" class="btn-project btn-secondary">Detayları Gör</a>
+            <a href="https://github.com/senalofca0" class="btn-project btn-secondary" target="_blank">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="/js/jquery-3.4.1.min.js"></script>
+  <script src="/js/bootstrap.js"></script>
+
+  <script>
+    // Filter functionality
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        // Remove active class from all buttons
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        // Add active class to clicked button
+        btn.classList.add('active');
+        
+        const filter = btn.getAttribute('data-filter');
+        const cards = document.querySelectorAll('.project-card');
+        
+        cards.forEach(card => {
+          if (filter === 'all' || card.getAttribute('data-category').includes(filter)) {
+            card.style.display = 'block';
+            card.style.animation = 'fadeIn 0.5s ease';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    // Butterfly animation - Same as homepage
+    const butterflyCount = 8;
+    const butterflies = [];
+
+    function createButterfly() {
+      const butterfly = document.createElement('div');
+      butterfly.classList.add('butterfly');
+
+      butterfly.style.top = Math.random() * (window.innerHeight - 60) + 'px';
+      butterfly.style.left = Math.random() * (window.innerWidth - 60) + 'px';
+
+      butterfly.speedX = (Math.random() * 1.5 + 0.5) * (Math.random() < 0.5 ? 1 : -1);
+      butterfly.speedY = (Math.random() * 0.8 + 0.2) * (Math.random() < 0.5 ? 1 : -1);
+
+      document.body.appendChild(butterfly);
+      butterflies.push(butterfly);
+    }
+
+    function moveButterflies() {
+      butterflies.forEach(b => {
+        let top = parseFloat(b.style.top);
+        let left = parseFloat(b.style.left);
+
+        top += b.speedY;
+        left += b.speedX;
+
+        if (top <= 0) {
+          top = 0;
+          b.speedY = -b.speedY;
+        }
+        if (top >= window.innerHeight - 60) {
+          top = window.innerHeight - 60;
+          b.speedY = -b.speedY;
+        }
+        if (left <= 0) {
+          left = 0;
+          b.speedX = -b.speedX;
+        }
+        if (left >= window.innerWidth - 60) {
+          left = window.innerWidth - 60;
+          b.speedX = -b.speedX;
+        }
+
+        const sway = Math.sin(Date.now() / 1000 + left / 50) * 3;
+
+        b.style.top = (top + sway * 0.3) + 'px';
+        b.style.left = left + 'px';
+
+        if (b.speedX > 0) {
+          b.style.transform = `scaleX(1) rotate(${sway}deg)`;
+        } else {
+          b.style.transform = `scaleX(-1) rotate(${-sway}deg)`;
+        }
+      });
+
+      requestAnimationFrame(moveButterflies);
+    }
+
+    for (let i = 0; i < butterflyCount; i++) {
+      createButterfly();
+    }
+
+    moveButterflies();
+  </script>
+</body>

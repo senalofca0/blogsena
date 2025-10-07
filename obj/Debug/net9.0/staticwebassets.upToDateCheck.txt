@@ -1,0 +1,207 @@
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\images\butterfly.svg
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\jquery\dist\jquery.slim.js
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\css\animations.css
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\jquery\LICENSE.txt
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\js\jquery-3.4.1.min.js
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\css\responsive.css
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\index.html
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\css\site.css
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\jquery\dist\jquery.slim.min.js
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\jquery-validation\dist\additional-methods.js
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\images\blog-icons\api.svg
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\css\enhanced-cards.css
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\jquery-validation\dist\jquery.validate.js
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\css\bootstrap.css
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\images\projects\placeholder.txt
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\jquery\dist\jquery.min.map
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\images\blog-icons\microservices.svg
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\images\projects\ecommerce.svg
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\js\bootstrap.js
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\images\projects\mobile.svg
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\projects.html
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\images\blog-icons\ai-robot.svg
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\images\projects\api.svg
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\images\blog-icons\database.svg
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\jquery\dist\jquery.js
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\images\projects\blog.svg
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\jquery\dist\jquery.min.js
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\js\site.js
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\demo-ecommerce.html
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\js\bootstrap.js
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\images\projects\webapp.svg
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\about.html
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\jquery\dist\jquery.slim.min.map
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\images\blog-icons\clean-code.svg
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\favicon.ico
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\css\projects.css
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\contact.html
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\images\blog-icons\python.svg
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\jquery-validation\LICENSE.md
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+C:\Users\akcak\Desktop\yeniler\proje - Kopya - Kopya - Kopya\wwwroot\lib\bootstrap\dist\css\bootstrap.css
+wwwroot\about.html
+wwwroot\contact.html
+wwwroot\css\animations.css
+wwwroot\css\bootstrap.css
+wwwroot\css\enhanced-cards.css
+wwwroot\css\projects.css
+wwwroot\css\responsive.css
+wwwroot\css\site.css
+wwwroot\demo-ecommerce.html
+wwwroot\favicon.ico
+wwwroot\images\about-bg.jpg
+wwwroot\images\b1.jpg
+wwwroot\images\b2.jpg
+wwwroot\images\blog-icons\ai-robot.svg
+wwwroot\images\blog-icons\api.svg
+wwwroot\images\blog-icons\clean-code.svg
+wwwroot\images\blog-icons\database.svg
+wwwroot\images\blog-icons\microservices.svg
+wwwroot\images\blog-icons\python.svg
+wwwroot\images\butterfly.svg
+wwwroot\images\c1.jpg
+wwwroot\images\c2.jpg
+wwwroot\images\client1.png
+wwwroot\images\client2.png
+wwwroot\images\facebook.png
+wwwroot\images\footer-img.jpg
+wwwroot\images\hero-bg.jpg
+wwwroot\images\instagram.png
+wwwroot\images\left-angle.png
+wwwroot\images\left-black-arrow.png
+wwwroot\images\linkedin.png
+wwwroot\images\location.png
+wwwroot\images\logo.png
+wwwroot\images\mail.png
+wwwroot\images\menu.png
+wwwroot\images\next.png
+wwwroot\images\next-arrow.png
+wwwroot\images\next-grey.png
+wwwroot\images\play-icon.png
+wwwroot\images\prev.png
+wwwroot\images\prev-arrow.png
+wwwroot\images\prev-grey.png
+wwwroot\images\projects\api.svg
+wwwroot\images\projects\blog.svg
+wwwroot\images\projects\ecommerce.svg
+wwwroot\images\projects\mobile.svg
+wwwroot\images\projects\placeholder.txt
+wwwroot\images\projects\webapp.svg
+wwwroot\images\quote.png
+wwwroot\images\right-angle.png
+wwwroot\images\right-black-arrow.png
+wwwroot\images\search-icon.png
+wwwroot\images\telephone.png
+wwwroot\images\twitter.png
+wwwroot\images\youtube.png
+wwwroot\index.html
+wwwroot\js\bootstrap.js
+wwwroot\js\jquery-3.4.1.min.js
+wwwroot\js\site.js
+wwwroot\lib\bootstrap\dist\css\bootstrap.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+wwwroot\lib\bootstrap\LICENSE
+wwwroot\lib\jquery\dist\jquery.js
+wwwroot\lib\jquery\dist\jquery.min.js
+wwwroot\lib\jquery\dist\jquery.min.map
+wwwroot\lib\jquery\dist\jquery.slim.js
+wwwroot\lib\jquery\dist\jquery.slim.min.js
+wwwroot\lib\jquery\dist\jquery.slim.min.map
+wwwroot\lib\jquery\LICENSE.txt
+wwwroot\lib\jquery-validation\dist\additional-methods.js
+wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+wwwroot\lib\jquery-validation\LICENSE.md
+wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
+wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
+wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
+wwwroot\projects.html

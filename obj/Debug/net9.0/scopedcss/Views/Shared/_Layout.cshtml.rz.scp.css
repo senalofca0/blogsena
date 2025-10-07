@@ -1,0 +1,77 @@
+a.navbar-brand[b-to5e2lbxah] {
+  white-space: normal;
+  text-align: center;
+  word-break: break-all;
+  color: #ffffff; /* Beyaz ton */
+}
+
+a[b-to5e2lbxah] {
+  color: #ffffff; /* Beyaz */
+  text-decoration: none;
+}
+
+a:hover[b-to5e2lbxah] {
+  color: #ff4da6; /* Pembe hover */
+}
+
+.btn-primary[b-to5e2lbxah] {
+  color: #fff;
+  background-color: #ff4da6; /* Pembe */
+  border-color: #e03a8a; /* Koyu pembe */
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.btn-primary:hover[b-to5e2lbxah] {
+  background-color: #ff79b0; /* Açık pembe */
+  border-color: #ff66a3; /* Orta pembe */
+}
+
+.nav-pills .nav-link.active[b-to5e2lbxah],
+.nav-pills .show > .nav-link[b-to5e2lbxah] {
+  color: #fff;
+  background-color: #ff4da6; /* Pembe */
+  border-color: #e03a8a;
+}
+
+.border-top[b-to5e2lbxah] {
+  border-top: 1px solid #2a2a2a; /* Koyu siyah-gri */
+}
+
+.border-bottom[b-to5e2lbxah] {
+  border-bottom: 1px solid #2a2a2a;
+}
+
+.box-shadow[b-to5e2lbxah] {
+  box-shadow: 0 .25rem .75rem rgba(255, 77, 166, 0.25); /* Pembe gölge */
+}
+
+button.accept-policy[b-to5e2lbxah] {
+  font-size: 1rem;
+  line-height: inherit;
+  color: #fff;
+  background-color: #ff4da6;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button.accept-policy:hover[b-to5e2lbxah] {
+  background-color: #ff79b0;
+}
+
+.footer[b-to5e2lbxah] {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  white-space: nowrap;
+  line-height: 60px;
+  background-color: #1a1a1a; /* Koyu siyah */
+  color: #fff;
+  text-align: center;
+  font-weight: 600;
+}
+
+
+

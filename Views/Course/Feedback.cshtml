@@ -1,0 +1,111 @@
+@model proje.Models.Candidate
+
+<style>
+/* Genel konteyner stili */
+div.application-container {
+  background-color: #1a1a1a; /* Koyu zemin */
+  color: #ffc0d1; /* Açık pembe yazı rengi */
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 600px;
+  margin: 40px auto;
+  box-shadow: 0 8px 24px rgba(255, 77, 166, 0.4);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Başlık */
+h3.display-4 {
+  color: #ff4da6;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-shadow: 0 0 5px #ff4da6aa;
+}
+
+/* Vurgulanan kelime */
+mark {
+  background-color: #ff4da6;
+  color: #1a1a1a;
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+/* Paragraflar */
+.lead {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  line-height: 1.4;
+}
+
+/* Blockquote */
+.blockquote {
+  font-style: italic;
+  border-left: 4px solid #ff4da6;
+  padding-left: 16px;
+  color: #ffb3d1;
+  margin: 25px 0;
+}
+
+/* Tarih bilgisinin rengi */
+.text-muted {
+  color: #d8a8bd;
+  font-size: 0.9rem;
+  margin-bottom: 30px;
+}
+
+/* Buton grubu */
+.btn-group {
+  display: flex;
+  gap: 15px;
+}
+
+/* Butonlar */
+.btn-outline-success {
+  border-color: #ff4da6;
+  color: #ff4da6;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  padding: 0.5rem 1.2rem;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.btn-outline-success:hover {
+  background-color: #ff4da6;
+  color: #1a1a1a;
+  border-color: #ff4da6;
+}
+
+.btn-success {
+  background-color: #ff4da6;
+  border-color: #ff4da6;
+  color: #1a1a1a;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+  padding: 0.5rem 1.2rem;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.btn-success:hover {
+  background-color: #ffc0d1;
+  border-color: #ffc0d1;
+  color: #1a1a1a;
+  box-shadow: 0 0 12px #ffc0d1aa;
+}
+</style>
+
+<div class="application-container">
+    <h3 class="display-4">Tebrikler @Model.FullName</h3>
+    <p class="lead">Başvuru isteğiniz <mark>kabul edildi.</mark></p>
+    <p class="lead">İlginiz için teşekkürler.</p>
+    <hr/>
+    <blockquote class="blockquote">
+         @Model.SelectedCourse kampını seçtiniz.
+    </blockquote>
+    <p class="text-muted"> Başvuru tarihiniz ve saatiniz @Model.ApplyAt.ToString("dd MMM yyyy").</p>
+    <div class="btn-group">
+        
+        <a class="btn btn-success" asp-action="Index" asp-controller="Home">Anasayfa</a>
+    </div>
+</div>

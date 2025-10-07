@@ -1,0 +1,561 @@
+﻿@{
+    ViewData["Title"] = "Sena Biriktir | Blog";
+}
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <meta name="description" content="Sena Biriktir'in kişisel teknoloji ve yazılım blogu" />
+
+  <title>@ViewData["Title"]</title>
+
+  <!-- Font & CSS -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+  <link rel="stylesheet" href="/css/bootstrap.css" />
+  <link rel="stylesheet" href="/css/style.css" />
+
+  <!-- Animasyon CSS'sini dahil et (keyframes burada) -->
+  <link rel="stylesheet" href="/css/animations.css" />
+<style>
+/* Genel Stil */
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: linear-gradient(135deg, #1a1a1a 40%, #0e0e0e 60%);
+  color: #ffffff;
+  overflow-x: hidden;
+  position: relative;
+  min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+  background-color: rgba(40, 40, 40, 0.95);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.navbar a, .btn {
+  color: #f5f5f5 !important;
+  transition: color 0.3s ease;
+}
+
+.navbar a:hover, .btn:hover {
+  color: #d3d3d3 !important;
+}
+
+.navbar-brand span {
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 28px;
+  text-shadow: 0 0 4px #888;
+}
+
+/* Hero Bölümü */
+.hero_section {
+  background: linear-gradient(135deg, #2a2a2a 30%, #1e1e1e 70%);
+  box-shadow: 0 0 16px #000 inset;
+  border-radius: 20px;
+  padding: 150px 0;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.hero_section h1 {
+  font-size: 3rem;
+  color: #fff;
+  margin-bottom: 0.5em;
+  text-shadow: 0 0 8px #555, 0 0 14px #000;
+}
+
+/* Typing effect - Sürekli döngü */
+.typing-effect {
+  font-weight: 600;
+  font-size: 1.3rem;
+  color: #d3d3d3;
+  text-shadow: 0 0 4px #999;
+  border-right: 2px solid #aaa;
+  white-space: nowrap;
+  overflow: hidden;
+  display: inline-block;
+  padding-right: 5px;
+  width: 0;
+  animation: typing 6s steps(40) infinite, blink 0.75s step-end infinite;
+}
+
+@@keyframes typing {
+  0% { width: 0; }
+  50% { width: 100%; }
+  100% { width: 0; }
+}
+
+@@keyframes blink {
+  50% { border-color: transparent; }
+}
+
+/* Kartlar - Enhanced cards.css dosyasından alınacak */
+
+/* Butonlar */
+.btn-primary {
+  background-color: #333;
+  border-color: #333;
+  box-shadow: 0 0 6px #111;
+  color: #fff;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #555;
+  box-shadow: 0 0 12px #333;
+  color: #fff;
+}
+
+.btn-outline-light {
+  border-color: #aaa;
+  color: #aaa;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-light:hover {
+  color: #fff;
+  border-color: #888;
+  background-color: transparent;
+}
+
+/* About-specific styles */
+.about-section {
+  margin-bottom: 50px;
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #fff;
+  text-align: center;
+  margin-bottom: 30px;
+  text-shadow: 0 0 4px #555;
+}
+
+.profile-image {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #2a2a2a 30%, #1e1e1e 70%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 30px;
+  border: 3px solid #333;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+  transition: all 0.3s ease;
+}
+
+.profile-image:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 30px rgba(85, 85, 85, 0.5);
+}
+
+.profile-image i {
+  font-size: 4rem;
+  color: #aaa;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.skill-card {
+  background-color: #1e1e1e;
+  color: #e0e0e0;
+  border: 1px solid #333;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 10px;
+  box-shadow: 0 0 6px #222;
+  padding: 25px;
+  text-align: center;
+}
+
+.skill-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 12px #555;
+}
+
+.skill-icon {
+  font-size: 2.5rem;
+  color: #aaa;
+  margin-bottom: 15px;
+}
+
+.skill-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.skill-description {
+  font-size: 0.9rem;
+  color: #d3d3d3;
+  line-height: 1.5;
+}
+
+.timeline {
+  position: relative;
+  margin: 30px 0;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(to bottom, #333, #555, #333);
+  transform: translateX(-50%);
+}
+
+.timeline-item {
+  display: flex;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.timeline-item:nth-child(odd) {
+  flex-direction: row-reverse;
+}
+
+.timeline-content {
+  background-color: #1e1e1e;
+  color: #e0e0e0;
+  border: 1px solid #333;
+  border-radius: 10px;
+  box-shadow: 0 0 6px #222;
+  padding: 20px;
+  width: 45%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.timeline-content:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 12px #555;
+}
+
+.timeline-date {
+  background-color: #333;
+  color: #fff;
+  padding: 5px 15px;
+  border-radius: 15px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  display: inline-block;
+}
+
+.timeline-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 8px;
+}
+
+.timeline-description {
+  font-size: 0.9rem;
+  color: #d3d3d3;
+  line-height: 1.5;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: 50%;
+  top: 20px;
+  width: 12px;
+  height: 12px;
+  background-color: #555;
+  border-radius: 50%;
+  transform: translateX(-50%);
+  border: 2px solid #333;
+}
+
+.contact-info {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.contact-btn {
+  background-color: #333;
+  border-color: #333;
+  box-shadow: 0 0 6px #111;
+  color: #fff;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  padding: 10px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.contact-btn:hover {
+  background-color: #555;
+  box-shadow: 0 0 12px #333;
+  color: #fff;
+  text-decoration: none;
+  transform: translateY(-2px);
+}
+
+/* Kelebek - Arka planda hareket */
+.butterfly {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  background-image: url('/images/butterfly.svg');
+  background-size: contain;
+  background-repeat: no-repeat;
+  pointer-events: none;
+  z-index: 1;
+  animation: flap 1.3s ease-in-out infinite;
+  filter: drop-shadow(0 0 5px #aaa);
+  transition: filter 0.3s ease;
+  will-change: transform, top, left;
+  opacity: 0.7;
+}
+
+.butterfly:hover {
+  filter: drop-shadow(0 0 12px #fff);
+}
+
+/* Blog Icon Styles */
+.card .d-flex > div:first-child {
+  transition: all 0.3s ease;
+}
+
+.card:hover .d-flex > div:first-child {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+}
+
+.card .d-flex > div:first-child i {
+  transition: all 0.3s ease;
+  font-size: 1.2rem;
+}
+
+.card:hover .d-flex > div:first-child i {
+  transform: scale(1.2);
+  filter: brightness(1.3);
+}
+</style>
+
+  
+</head>
+
+<body>
+  <!-- Navbar (varsa ekleyebilirsin) -->
+
+  <!-- Hero Bölümü -->
+  <section class="hero_section" style="padding: 60px 0;">
+    <div class="container">
+      <h1 style="font-size: 2.5rem;">Merhaba, Ben Sena!</h1>
+      <p class="typing-effect">Yazılım ⬩ Python ⬩ C# ⬩ Backend ⬩ AI ⬩ Developer</p>
+      <div class="mt-4 text-center">
+        <a class="btn btn-outline-light mx-2" href="#blog-posts">Blog Yazıları</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+
+
+    <!-- Blog Posts Section -->
+    <section id="blog-posts" class="about-section" style="margin-bottom: 50px; margin-top: 80px;">
+      <div class="row">
+        <div class="col-md-6 col-lg-4 mb-4">
+          <div class="card">
+            <div class="card-body">
+              <div class="d-flex align-items-center mb-3">
+                <div style="width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-right: 15px; background-image: url('/images/blog-icons/ai-robot.svg'); background-size: cover; background-position: center;">
+                </div>
+                <div>
+                  <h5 class="card-title mb-1">Yapay Zeka ve Gelecek</h5>
+                  <small class="text-muted">15 Ocak 2025</small>
+                </div>
+              </div>
+              <p class="card-text">AI teknolojilerinin yazılım geliştirmedeki rolü ve gelecekteki potansiyeli üzerine düşüncelerim.</p>
+              <a href="#" class="btn btn-primary btn-sm">Devamını Oku</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 mb-4">
+          <div class="card">
+            <div class="card-body">
+              <div class="d-flex align-items-center mb-3">
+                <div style="width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-right: 15px; background-image: url('/images/blog-icons/clean-code.svg'); background-size: cover; background-position: center;">
+                </div>
+                <div>
+                  <h5 class="card-title mb-1">Clean Code Prensipleri</h5>
+                  <small class="text-muted">10 Ocak 2025</small>
+                </div>
+              </div>
+              <p class="card-text">Temiz kod yazmanın önemi ve C# ile ASP.NET Core projelerinde uyguladığım best practice'ler.</p>
+              <a href="#" class="btn btn-primary btn-sm">Devamını Oku</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 mb-4">
+          <div class="card">
+            <div class="card-body">
+              <div class="d-flex align-items-center mb-3">
+                <div style="width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-right: 15px; background-image: url('/images/blog-icons/python.svg'); background-size: cover; background-position: center;">
+                </div>
+                <div>
+                  <h5 class="card-title mb-1">Python ile Veri Analizi</h5>
+                  <small class="text-muted">5 Ocak 2025</small>
+                </div>
+              </div>
+              <p class="card-text">Pandas ve NumPy kullanarak veri analizi projelerinde karşılaştığım ipuçları ve çözümler.</p>
+              <a href="#" class="btn btn-primary btn-sm">Devamını Oku</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 mb-4">
+          <div class="card">
+            <div class="card-body">
+              <div class="d-flex align-items-center mb-3">
+                <div style="width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-right: 15px; background-image: url('/images/blog-icons/database.svg'); background-size: cover; background-position: center;">
+                </div>
+                <div>
+                  <h5 class="card-title mb-1">Entity Framework Tips</h5>
+                  <small class="text-muted">28 Aralık 2024</small>
+                </div>
+              </div>
+              <p class="card-text">EF Core ile performanslı veritabanı işlemleri için kullandığım teknikler ve optimizasyon yöntemleri.</p>
+              <a href="#" class="btn btn-primary btn-sm">Devamını Oku</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 mb-4">
+          <div class="card">
+            <div class="card-body">
+              <div class="d-flex align-items-center mb-3">
+                <div style="width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-right: 15px; background-image: url('/images/blog-icons/microservices.svg'); background-size: cover; background-position: center;">
+                </div>
+                <div>
+                  <h5 class="card-title mb-1">Mikroservis Mimarisi</h5>
+                  <small class="text-muted">20 Aralık 2024</small>
+                </div>
+              </div>
+              <p class="card-text">Büyük ölçekli projelerde mikroservis mimarisine geçiş deneyimlerim ve karşılaştığım zorluklar.</p>
+              <a href="#" class="btn btn-primary btn-sm">Devamını Oku</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 mb-4">
+          <div class="card">
+            <div class="card-body">
+              <div class="d-flex align-items-center mb-3">
+                <div style="width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-right: 15px; background-image: url('/images/blog-icons/api.svg'); background-size: cover; background-position: center;">
+                </div>
+                <div>
+                  <h5 class="card-title mb-1">API Tasarım Rehberi</h5>
+                  <small class="text-muted">15 Aralık 2024</small>
+                </div>
+              </div>
+              <p class="card-text">RESTful API tasarımında dikkat ettiğim noktalar ve ASP.NET Core Web API best practice'leri.</p>
+              <a href="#" class="btn btn-primary btn-sm">Devamını Oku</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-4">
+        <a href="#" class="btn btn-outline-light btn-lg">Tüm Yazıları Görüntüle</a>
+      </div>
+    </section>
+  </div>
+
+
+
+  <script src="/js/jquery-3.4.1.min.js"></script>
+  <script src="/js/bootstrap.js"></script>
+
+  <script>
+    const butterflyCount = 10; // Kelebek sayısı
+const butterflies = [];
+
+function createButterfly() {
+  const butterfly = document.createElement('div');
+  butterfly.classList.add('butterfly');
+
+  butterfly.style.top = Math.random() * (window.innerHeight - 60) + 'px';
+  butterfly.style.left = Math.random() * (window.innerWidth - 60) + 'px';
+
+  butterfly.speedX = (Math.random() * 1.5 + 0.5) * (Math.random() < 0.5 ? 1 : -1);
+  butterfly.speedY = (Math.random() * 0.8 + 0.2) * (Math.random() < 0.5 ? 1 : -1);
+
+  document.body.appendChild(butterfly);
+  butterflies.push(butterfly);
+}
+
+function moveButterflies() {
+  butterflies.forEach(b => {
+    let top = parseFloat(b.style.top);
+    let left = parseFloat(b.style.left);
+
+    top += b.speedY;
+    left += b.speedX;
+
+    if (top <= 0) {
+      top = 0;
+      b.speedY = -b.speedY;
+    }
+    if (top >= window.innerHeight - 60) {
+      top = window.innerHeight - 60;
+      b.speedY = -b.speedY;
+    }
+    if (left <= 0) {
+      left = 0;
+      b.speedX = -b.speedX;
+    }
+    if (left >= window.innerWidth - 60) {
+      left = window.innerWidth - 60;
+      b.speedX = -b.speedX;
+    }
+
+    // Daha yumuşak ve doğal sway hareketi
+    const sway = Math.sin(Date.now() / 1000 + left / 50) * 3;
+
+    b.style.top = (top + sway * 0.3) + 'px';
+    b.style.left = left + 'px';
+
+    if (b.speedX > 0) {
+      b.style.transform = `scaleX(1) rotate(${sway}deg)`;
+    } else {
+      b.style.transform = `scaleX(-1) rotate(${-sway}deg)`;
+    }
+  });
+
+  requestAnimationFrame(moveButterflies);
+}
+
+for (let i = 0; i < butterflyCount; i++) {
+  createButterfly();
+}
+
+moveButterflies();
+
+  </script>
+</body>  

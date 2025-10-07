@@ -1,0 +1,35 @@
+<svg width="120" height="110" viewBox="0 0 120 110" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="vibrantPinkGradient" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff8acc" />
+      <stop offset="50%" stop-color="#ff3e96" />
+      <stop offset="100%" stop-color="#d8206c" />
+    </linearGradient>
+
+    <!-- Canlı ama yumuşak parlaklık -->
+    <radialGradient id="glossyShine" cx="40%" cy="30%" r="50%">
+      <stop offset="0%" stop-color="white" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="white" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Kurdele gövdesi -->
+  <path d="M40 10 C20 40, 20 60, 40 70 C60 60, 60 40, 40 10 Z" fill="url(#vibrantPinkGradient)" stroke="#bf2b6d" stroke-width="2" />
+  <path d="M80 10 C100 40, 100 60, 80 70 C60 60, 60 40, 80 10 Z" fill="url(#vibrantPinkGradient)" stroke="#bf2b6d" stroke-width="2" />
+
+  <!-- Parlaklık efekti -->
+  <path d="M40 10 C20 40, 20 60, 40 70 C60 60, 60 40, 40 10 Z" fill="url(#glossyShine)" />
+  <path d="M80 10 C100 40, 100 60, 80 70 C60 60, 60 40, 80 10 Z" fill="url(#glossyShine)" />
+
+  <!-- Bağlama düğümü -->
+  <circle cx="60" cy="40" r="10" fill="url(#vibrantPinkGradient)" stroke="#a32058" stroke-width="2" />
+  <circle cx="60" cy="40" r="10" fill="url(#glossyShine)" />
+
+  <!-- Sol bacak -->
+  <path d="M55 50 C45 75, 35 95, 50 100 L55 90 Z" fill="url(#vibrantPinkGradient)" stroke="#bf2b6d" stroke-width="2" />
+  <path d="M55 50 C45 75, 35 95, 50 100 L55 90 Z" fill="url(#glossyShine)" opacity="0.3" />
+
+  <!-- Sağ bacak -->
+  <path d="M65 50 C75 75, 85 95, 70 100 L65 90 Z" fill="url(#vibrantPinkGradient)" stroke="#bf2b6d" stroke-width="2" />
+  <path d="M65 50 C75 75, 85 95, 70 100 L65 90 Z" fill="url(#glossyShine)" opacity="0.3" />
+</svg>

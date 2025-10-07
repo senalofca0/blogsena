@@ -1,0 +1,154 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <title>Blog</title>
+
+  <!-- CSS Dosyaları -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+  <link rel="stylesheet" href="/css/bootstrap.css" />
+  <link href="https://fonts.googleapis.com/css?family=Poppins:400,600,700&display=swap" rel="stylesheet">
+  <link href="/css/style.css" rel="stylesheet" />
+  <link href="/css/responsive.css" rel="stylesheet" />
+  <link href="/css/enhanced-cards.css" rel="stylesheet" />
+
+  <style>
+    /* Genel body ayarları */
+    body.sub_page {
+      background: linear-gradient(135deg, #454445,#000000 );
+      font-family: 'Poppins', sans-serif;
+      color: #ffffff;
+      min-height: 100vh;
+      margin: 0;
+    }
+
+    /* Navbar */
+    .header_section {
+      background-color: rgba(40, 40, 40, 0.95);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+      padding: 15px 0;
+    }
+
+    .navbar-brand span {
+      font-weight: 700;
+      font-size: 1.8rem;
+      color: #ffffff;
+      letter-spacing: 2px;
+      text-shadow: 0 0 8px #ffffff;
+    }
+
+    /* Navbar linkleri */
+    .navbar-nav .nav-link {
+      color: #ffffff;
+      font-weight: 600;
+      margin-right: 20px;
+      transition: color 0.3s ease;
+    }
+
+    .navbar-nav .nav-link:hover,
+    .navbar-nav .nav-link.active {
+      color: #ff4da6;
+      text-shadow: 0 0 8px #ff4da6;
+    }
+
+    /* Navbar toggler (mobil) */
+    .navbar-toggler {
+      border: 2px solid #ff4da6;
+      background-color: transparent;
+      outline: none;
+    }
+
+    .navbar-toggler-icon {
+      background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' "
+      + "xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(255,77,166, 1)' "
+      + "stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+    }
+
+    /* Admin butonu */
+    .user_option .btn-warning {
+      background-color: #ff4da6;
+      border: none;
+      font-weight: 700;
+      padding: 8px 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px #ff4da6cc;
+      transition: background-color 0.3s ease, box-shadow 0.3s ease;
+      color: #1a1a1a;
+    }
+
+    .user_option .btn-warning:hover {
+      background-color: #ff85c1;
+      box-shadow: 0 0 25px #ff85c1;
+      color: #111;
+    }
+
+    /* Footer */
+    .footer_section {
+      background-color: #1a1a1a;
+      height: 60px;
+      box-shadow: inset 0 1px 5px rgba(255, 77, 166, 0.5);
+    }
+  </style>
+</head>
+
+<body class="sub_page">
+  <div class="hero_area">
+    <!-- Header başlangıç -->
+    <header class="header_section">
+      <div class="container-fluid">
+        <nav class="navbar navbar-expand-lg custom_nav-container">
+          <a class="navbar-brand" href="/Home/Index">
+            <span>Sena's Blog</span>
+          </a>
+
+          <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+                  aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <div class="d-flex ml-auto flex-column flex-lg-row align-items-center">
+              <ul class="navbar-nav">
+                <li class="nav-item">
+                  <a class="nav-link" href="/Home/Index">Anasayfa</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="/Home/Projects">Projeler</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="/Home/About">Hakkımda</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="/Home/Contact">İletişim</a>
+                </li>
+              </ul>
+              <div class="user_option">
+                <form class="form-inline my-2 my-lg-0 ml-0 ml-lg-4 mb-3 mb-lg-0">
+                  <a class="btn btn-warning" href="/Admin/Login">Admin</a>
+                </form>
+              </div>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <!-- Header bitiş -->
+  </div>
+
+  @RenderBody()
+
+  <!-- Footer -->
+  <footer class="container-fluid footer_section">
+  </footer>
+
+  <!-- JS Dosyaları -->
+  <script src="/js/jquery-3.4.1.min.js"></script>
+  <script src="/js/bootstrap.js"></script>
+
+  @await RenderSectionAsync("Scripts", required: false)
+</body>
+
+</html>
