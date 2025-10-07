@@ -1,7 +1,7 @@
 <<<<<<< HEAD
 # Sena's Blog - Personal Portfolio Website
 
-🌟 **Live Demo:** [senalofca0.github.io](https://senalofca0.github.io)
+🌟
 
 ## 📋 About
 
