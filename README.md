@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Sena's Blog - Personal Portfolio Website
 
 🌟 **Live Demo:** [senalofca0.github.io](https://senalofca0.github.io)
@@ -127,3 +128,6 @@ MIT License - Kişisel kullanım için açık kaynak
 ---
 
 ⭐ **Bu projeyi beğendiyseniz star vermeyi unutmayın!**
+=======
+# blogsena
+>>>>>>> ce238d6932e9a08af1c300b6a84231e0a0be4c0a
